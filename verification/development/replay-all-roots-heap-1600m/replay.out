@@ -1,0 +1,29 @@
+Fresh package replay: /home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-cmlpg1l_
+Replay progress: Checking Cubical.Foundations.SIP (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-cmlpg1l_/cubical/Cubical/Foundations/SIP.agda).
+Replay progress: Checking Cubical.Data.FinSet.Induction (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-cmlpg1l_/cubical/Cubical/Data/FinSet/Induction.agda).
+Replay progress: Checking Cubical.Data.Rationals (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-cmlpg1l_/cubical/Cubical/Data/Rationals.agda).
+Replay progress: Checking WeightedOrbitMass (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-cmlpg1l_/src/WeightedOrbitMass.agda).
+Replay progress: Checking GenericDimensionStability (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-cmlpg1l_/src/GenericDimensionStability.agda).
+Replay progress: Checking HCardOpaqueEquivalence (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-cmlpg1l_/src/HCardOpaqueEquivalence.agda).
+Replay progress: Checking HCardOpaqueEquivalence (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-cmlpg1l_/src/HCardOpaqueEquivalence.agda).
+Replay progress: Checking Cubical.HITs.Pushout.KrausVonRaumer (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-cmlpg1l_/cubical/Cubical/HITs/Pushout/KrausVonRaumer.agda).
+Replay progress: Checking Cubical.HITs.SmashProduct.Induction (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-cmlpg1l_/cubical/Cubical/HITs/SmashProduct/Induction.agda).
+Replay progress: Checking Cubical.Algebra.Group.GroupPath (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-cmlpg1l_/cubical/Cubical/Algebra/Group/GroupPath.agda).
+Replay progress: Checking Cubical.Algebra.Semiring.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-cmlpg1l_/cubical/Cubical/Algebra/Semiring/Base.agda).
+Replay exit: 251
+     Checking HigherC2Core (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-cmlpg1l_/src/HigherC2Core.agda).
+    Checking HigherC2Checks (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-cmlpg1l_/src/HigherC2Checks.agda).
+     Checking PathFibration (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-cmlpg1l_/src/PathFibration.agda).
+    Checking MonodromyChecks (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-cmlpg1l_/src/MonodromyChecks.agda).
+    Checking PathFamily (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-cmlpg1l_/src/PathFamily.agda).
+   Checking LoopLiftMassChecks6 (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-cmlpg1l_/src/LoopLiftMassChecks6.agda).
+    Checking ContractibleStabilizer6 (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-cmlpg1l_/src/ContractibleStabilizer6.agda).
+   Checking LowerCompatibility (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-cmlpg1l_/src/LowerCompatibility.agda).
+   Checking DisconnectedFibration7 (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-cmlpg1l_/src/DisconnectedFibration7.agda).
+    Checking ConnectedComponents7 (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-cmlpg1l_/src/ConnectedComponents7.agda).
+    Checking FiniteIndexedTwo7 (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-cmlpg1l_/src/FiniteIndexedTwo7.agda).
+     Checking FiniteIndexedGeometry7 (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-cmlpg1l_/src/FiniteIndexedGeometry7.agda).
+     Checking FiniteIndexedWeights7 (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-cmlpg1l_/src/FiniteIndexedWeights7.agda).
+agda: Heap exhausted;
+agda: Current maximum heap size is 1677721600 bytes (1600 MB).
+agda: Use `+RTS -M<size>' to increase it.

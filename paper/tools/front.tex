@@ -1,0 +1,49 @@
+\documentclass{lmcs}
+
+\keywords{homotopy cardinality, \texorpdfstring{$\pi$}{pi}-finite types, homotopy type theory, univalent foundations, Cubical Agda, formalized mathematics}
+
+\usepackage[utf8]{inputenc}
+\usepackage{amssymb}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{fancyvrb}
+\usepackage{newunicodechar}
+
+\newcommand{\agda}[1]{\textup{\texttt{#1}}}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\DefineVerbatimEnvironment{agdacode}{Verbatim}{fontsize=\small,fontshape=n,xleftmargin=1em}
+
+\newunicodechar{π}{\texorpdfstring{\ensuremath{\pi}}{pi}}
+\newunicodechar{Σ}{\ensuremath{\Sigma}}
+\newunicodechar{β}{\ensuremath{\beta}}
+\newunicodechar{λ}{\ensuremath{\lambda}}
+\newunicodechar{φ}{\ensuremath{\varphi}}
+\newunicodechar{ℓ}{\ensuremath{\ell}}
+\newunicodechar{ℕ}{\ensuremath{\mathbb{N}}}
+\newunicodechar{ℚ}{\ensuremath{\mathbb{Q}}}
+\newunicodechar{→}{\ensuremath{\to}}
+\newunicodechar{∈}{\ensuremath{\in}}
+\newunicodechar{∙}{\ensuremath{\cdot}}
+\newunicodechar{∞}{\ensuremath{\infty}}
+\newunicodechar{∥}{\ensuremath{\Vert}}
+\newunicodechar{≡}{\ensuremath{\equiv}}
+\newunicodechar{≼}{\ensuremath{\preccurlyeq}}
+\newunicodechar{₂}{\ensuremath{{}_2}}
+\newunicodechar{·}{\ensuremath{\cdot}}
+\newunicodechar{×}{\ensuremath{\times}}
+\newunicodechar{–}{\textendash\allowbreak{}}
+\setlength{\emergencystretch}{2em}
+
+\begin{document}
+
+\title[Homotopy Cardinality of Dependent Sums in All Dimensions]{Homotopy Cardinality of Dependent Sums in All Dimensions:\texorpdfstring{\\}{ }A Representative-Free Formalization in Cubical Agda}
+
+\author{Nikodem Witkowski}
+\address{Independent scholar}
+
+\begin{abstract}
+Homotopy cardinality counts a $\pi$-finite space together with its symmetries: each component contributes the alternating product of the orders of its homotopy groups. I give a constructive proof, formalized in Cubical Agda for every truncation level, of the dependent-sum formula for this invariant. Let $B$ be a $\pi$-finite $n$-type and $P$ a family of $\pi$-finite $(n-1)$-types over $B$ in the same universe. Then the total space is a $\pi$-finite $n$-type, and its cardinality is the sum over the components of $B$ of fiber cardinality times component weight. The weight of a component is the reciprocal of the cardinality of its loop space. Bases need not be connected, and bases and fibers may be empty. Because the invariant is stable under raising the truncation bound, the same formula holds for bases and fibers of arbitrary bounded levels, and I formalize this corollary as well. The numerical identity is classical. What is new is a constructive derivation for an invariant defined intrinsically, by recursion from finite-set cardinality, finite sums and certified inversion of positive rationals. The proof chooses no points in components, no orbit representatives and no fraction representatives. Its induction has to pass through the general case, since loop spaces are rarely connected, and I eliminate mere existence only into propositions that bundle a finiteness witness with an equation. Examples combine nontrivial monodromy with nontrivial first and second homotopy.
+\end{abstract}
+
+\maketitle
+

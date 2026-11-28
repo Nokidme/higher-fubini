@@ -18,6 +18,10 @@ The recursion combines `GenericFubiniSeed`, `GenericConnectedStep`, and `Generic
 
 `GenericMonodromy` supplies the representative-free action and component/orbit equivalence. `GenericLoopGeometry` identifies transport-lift totals with actual total loop types. `GenericLoopWeights` proves uniform loop-component weights and transport invariance. `GenericLiftMass` supplies fixed-or-zero hom-space masses. `GenericSupportSum` proves finite rational support identities, and `GenericUnitArithmetic` handles certified inverse products. `GenericFubiniInterface` states the precise stage interfaces and right-hand side.
 
+## Bounded levels
+
+`GenericBoundedFubini` proves the bounded-level corollary. The inductive relation `m ≼ n` records lower bounds on levels, and `PF-raise*` iterates raising along it. `hcardN-raise*` and `componentWeightN-raise*` show that raising preserves cardinality and each component weight. `bounded-dependent-sum-theorem` and `bounded-dependent-sum-formula` give the formula for a `PF (suc m)` base and `PF k` fibers at any common level `n` with `m ≼ n` and `k ≼ n`, with the right-hand side `boundedRHS` computed at the original levels; `same-level-dependent-sum-formula` is the case of base and fibers at the same level. Its direct local imports are `OpaqueRationalSums`, `GenericFinite`, `GenericRational`, `GenericCardinality`, `GenericDimensionStability`, `GenericFubiniInterface` and `GeneralFubini`.
+
 ## Regressions and retained roots
 
 `GenericDimensionStability` and `GenericChecks` are the new dimension-stability and numerical regression modules; the final verification record identifies their checked exports. The old reflexivity probes retain their original, witness-specific endpoints, rather than asserting generic definitional computation.

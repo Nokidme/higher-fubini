@@ -1,8 +1,8 @@
 {
-  "status": "private local archival-documentation refresh; prepared, not uploaded, pushed, or published",
+  "status": "private local branch bounded-levels; committed locally, not pushed, uploaded, or published",
   "agda_version": "2.6.4.3",
   "cubical_commit": "d69d74c8da03c70325718f96d578d51b622e1dbf",
-  "local_agda_files": 159,
+  "local_agda_files": 160,
   "successful_cold_runs": [
     {
       "directory": "cold-general-_ow4szfb",
@@ -17,6 +17,14 @@
         "GenericLowDimensional",
         "ColdMixedReproduction"
       ]
+    },
+    {
+      "directory": "cold-bokffp47",
+      "roots": [
+        "GenericBoundedFubini"
+      ],
+      "helper": "REPLAY.py",
+      "date": "2026-11-28"
     }
   ],
   "reserved_zenodo_doi": "10.5281/zenodo.24619560",
@@ -40,6 +48,16 @@
     "status": "inaccessible from current account; historical reference; no deletion or current-payload claim"
   },
   "documentation_refresh_record": "DOCUMENTATION-REFRESH.json",
-  "historical_document_directory": "history/2026-11-27",
-  "historical_verification_records": "unchanged byte-for-byte; original manuscript/bibliography hashes retained"
+  "historical_document_directory": [
+    "history/2026-11-27",
+    "history/2026-11-28"
+  ],
+  "historical_verification_records": "unchanged byte-for-byte; original manuscript/bibliography hashes retained",
+  "bounded_levels_update": {
+    "date": "2026-11-28",
+    "new_module": "src/GenericBoundedFubini.agda",
+    "verification_record": "verification/bounded-levels-verification.json",
+    "manuscript": "replaced by the rewritten paper; previous version in history/2026-11-28/",
+    "paper_source": "paper/"
+  }
 }

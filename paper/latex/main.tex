@@ -1,0 +1,610 @@
+\documentclass{lmcs}
+
+\keywords{homotopy cardinality, \texorpdfstring{$\pi$}{pi}-finite types, homotopy type theory, univalent foundations, Cubical Agda, formalized mathematics}
+
+\usepackage[utf8]{inputenc}
+\usepackage{amssymb}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{fancyvrb}
+\usepackage{newunicodechar}
+
+\newcommand{\agda}[1]{\textup{\texttt{#1}}}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\DefineVerbatimEnvironment{agdacode}{Verbatim}{fontsize=\small,fontshape=n,xleftmargin=1em}
+
+\newunicodechar{π}{\texorpdfstring{\ensuremath{\pi}}{pi}}
+\newunicodechar{Σ}{\ensuremath{\Sigma}}
+\newunicodechar{β}{\ensuremath{\beta}}
+\newunicodechar{λ}{\ensuremath{\lambda}}
+\newunicodechar{φ}{\ensuremath{\varphi}}
+\newunicodechar{ℓ}{\ensuremath{\ell}}
+\newunicodechar{ℕ}{\ensuremath{\mathbb{N}}}
+\newunicodechar{ℚ}{\ensuremath{\mathbb{Q}}}
+\newunicodechar{→}{\ensuremath{\to}}
+\newunicodechar{∈}{\ensuremath{\in}}
+\newunicodechar{∙}{\ensuremath{\cdot}}
+\newunicodechar{∞}{\ensuremath{\infty}}
+\newunicodechar{∥}{\ensuremath{\Vert}}
+\newunicodechar{≡}{\ensuremath{\equiv}}
+\newunicodechar{≼}{\ensuremath{\preccurlyeq}}
+\newunicodechar{₂}{\ensuremath{{}_2}}
+\newunicodechar{·}{\ensuremath{\cdot}}
+\newunicodechar{×}{\ensuremath{\times}}
+\newunicodechar{–}{\textendash\allowbreak{}}
+\setlength{\emergencystretch}{2em}
+
+\begin{document}
+
+\title[Homotopy Cardinality of Dependent Sums in All Dimensions]{Homotopy Cardinality of Dependent Sums in All Dimensions:\texorpdfstring{\\}{ }A Representative-Free Formalization in Cubical Agda}
+
+\author{Nikodem Witkowski}
+\address{Independent scholar}
+
+\begin{abstract}
+Homotopy cardinality counts a $\pi$-finite space together with its symmetries: each component contributes the alternating product of the orders of its homotopy groups. I give a constructive proof, formalized in Cubical Agda for every truncation level, of the dependent-sum formula for this invariant. Let $B$ be a $\pi$-finite $n$-type and $P$ a family of $\pi$-finite $(n-1)$-types over $B$ in the same universe. Then the total space is a $\pi$-finite $n$-type, and its cardinality is the sum over the components of $B$ of fiber cardinality times component weight. The weight of a component is the reciprocal of the cardinality of its loop space. Bases need not be connected, and bases and fibers may be empty. Because the invariant is stable under raising the truncation bound, the same formula holds for bases and fibers of arbitrary bounded levels, and I formalize this corollary as well. The numerical identity is classical. What is new is a constructive derivation for an invariant defined intrinsically, by recursion from finite-set cardinality, finite sums and certified inversion of positive rationals. The proof chooses no points in components, no orbit representatives and no fraction representatives. Its induction has to pass through the general case, since loop spaces are rarely connected, and I eliminate mere existence only into propositions that bundle a finiteness witness with an equation. Examples combine nontrivial monodromy with nontrivial first and second homotopy.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+Homotopy cardinality counts objects with symmetry. A finite groupoid contributes \(1/|\mathrm{Aut}(x)|\) for each isomorphism class of objects \(x\), and a connected π-finite 2-type contributes \(|\pi_2|/|\pi_1|\). In general a component of a π-finite space contributes \(\prod_i|\pi_i|^{(-1)^i}\), so that reciprocals and ordinary factors alternate with the dimension \cite{baezdolan2001,galvezkocktonks2018}. The invariant earns its place through one rule of computation, a Fubini formula for families. The cardinality of a total space is the sum, over the components of the base, of the cardinality of the fiber times the weight of the component. Gálvez-Carrillo, Kock and Tonks prove this rule for finite ∞-groupoids \cite[Lemma~3.5]{galvezkocktonks2018}, and in classical homotopy theory the argument takes a few lines.
+
+In univalent foundations the same statement is considerably harder to reach, and I find the reasons instructive. The first is definitional. Cardinality has to be a function out of the type, so it cannot depend on a chosen point in each component, on a chosen representative of each orbit of a monodromy action, or on a chosen numerator and denominator for each rational number. None of these choices is available as a function out of a truncation. The second reason is structural. The natural proof inducts on the truncation level and reduces the loop spaces of the total space to families over the loop spaces of the base. Those loop spaces are rarely connected, since their components are the elements of the fundamental group, so the induction cannot be run on connected bases alone. It must carry the statement for arbitrary bases at every level.
+
+I prove the formula in this setting for every truncation level and formalize the proof in Cubical Agda \cite{vezzosi2021}. I write \(\mathcal U\) for a universe, \(\pi_0X\) for the set truncation of \(X\), and \(\Omega_xX\) for the loop space \(x=x\).
+
+\begin{thm}[dependent sums]\label{thm:1}
+
+Let \(n\geq1\). Let \(B:\mathcal U\) be a π-finite \(n\)-type and \(P:B\to\mathcal U\) a family of π-finite \((n-1)\)-types. Then \(E:\equiv\sum_{b:B}P(b)\) is a π-finite \(n\)-type and
+\begin{equation}\label{eq:1}
+\operatorname{hcard}_n(E)
+ =\sum_{c\in\pi_0B}F(c)\,w_B(c),
+\end{equation}
+where \(F,w_B:\pi_0B\to\mathbb Q\) are the functions determined by \(F([b])=\operatorname{hcard}_{n-1}(P(b))\) and \(w_B([b])=1/\operatorname{hcard}_{n-1}(\Omega_bB)\). No pointedness, connectedness or inhabitation is assumed of \(B\) or of any fiber.
+
+\end{thm}
+
+The functions \(F\) and \(w_B\) are obtained by descent along the set truncation, so the right-hand side of \eqref{eq:1} never mentions a point of a component. An empty base gives the empty sum, and an empty fiber contributes zero.
+
+\begin{rem}[homotopy-group form]\label{rem:2}
+
+Iterating loop translation gives the familiar expression
+\begin{equation}\label{eq:2}
+w_B([b])=\prod_{i=1}^{n}|\pi_i(B,b)|^{(-1)^i}.
+\end{equation}
+
+This identification is standard mathematics, and I use it only as a reading of the recursive weight. I have not formalized it for general \(n\); the formalization compares the recursive invariant with independently defined homotopy-group expressions in dimensions one and two (Proposition~\ref{prop:7}).
+
+\end{rem}
+
+The adjacent levels in Theorem~\ref{thm:1} are the natural shape for the induction, though they are narrower than the classical statement. The invariant is unchanged when the truncation bound is raised (Proposition~\ref{prop:6}), and the component weights are unchanged as well, so both base and fibers can be lifted to a common level before Theorem~\ref{thm:1} is applied.
+
+\begin{cor}[bounded levels]\label{cor:3}
+
+Let \(m\geq1\) and \(k\geq0\), let \(B:\mathcal U\) be a π-finite \(m\)-type and \(P:B\to\mathcal U\) a family of π-finite \(k\)-types. Then \(E=\sum_{b:B}P(b)\) is a π-finite \(\max(m,k+1)\)-type and \(\operatorname{hcard}(E)=\sum_{c\in\pi_0B}F(c)\,w_B(c)\), where \(F([b])=\operatorname{hcard}_k(P(b))\) and \(w_B([b])=1/\operatorname{hcard}_{m-1}(\Omega_bB)\) are computed at the original levels of fiber and base.
+
+\end{cor}
+
+By Proposition~\ref{prop:6} the cardinality of \(E\) does not depend on the level at which it is computed, which is why I write it without a subscript. The case \(k=m\) covers families whose fibers sit at the same level as the base, as fibers of maps between \(m\)-types typically do.
+
+A small example shows what the weights do. Over the discrete base \(\mathsf{Bool}\) with fibers \(\mathsf{Unit}\) and \(\mathsf{Bool}\), both components have weight one, and \eqref{eq:1} gives \(1+2=3\), the number of points of the total space. Multiplying a single fiber by the cardinality of the base, as one may for connected bases, would give 2 or 4 depending on which fiber was chosen. Over the connected base \(\mathsf{BAut}(\mathsf{Fin}\,2)\), whose loop space has two points, the tautological family of two-element sets gives \(2\cdot\tfrac12=1\), and the total space, the type of pointed two-element sets, is indeed contractible. Both computations are checked in the artifact (§10).
+
+\subsection*{Prior work}
+\addcontentsline{toc}{subsection}{Prior work}
+
+Baez and Dolan describe the alternating-product invariant and its multiplicativity over connected bases \cite{baezdolan2001}. Gálvez-Carrillo, Kock and Tonks develop homotopy cardinality for finite ∞-groupoids and prove the fiberwise formula \(|E|=\sum_{[b]\in\pi_0B}|E_b|\,|B_{[b]}|\). In their journal version, Lemma 3.4 gives connected multiplicativity, Lemma 3.5 the fiberwise formula, and Lemma 3.10 the identification of component weight with reciprocal loop cardinality \cite{galvezkocktonks2018}. I make no claim of numerical priority for \eqref{eq:1}. For π-finite types in a single universe, Corollary~\ref{cor:3} has the generality of their fiberwise formula, and my contribution lies in how I derive it.
+
+Ortiz-Muñoz \cite[Thm.~3.4]{ortizmunoz2026}, crediting Omer Cantor, proves a dependent-sum formula over a 1-truncated base. The theorem assumes that the fibers have bounded truncation level and decidable equality, and its proof chooses a set \(Y_x\subseteq P_x\) of orbit representatives. Two observations locate my contribution relative to that result. The stabilizer count in its proof only needs to decide equality of transported fiber \emph{components}. I derive this decision from the finiteness of component sets instead of assuming it, and I replace the chosen representatives by elimination into propositions and sets. As stated, decidable equality of the fiber type already makes each fiber a set by Hedberg's theorem \cite{hedberg1998}, so in that formulation the fibers are 0-types, whereas mine may be π-finite types of any bounded level. For π-finite types, Theorem~\ref{thm:1} and Corollary~\ref{cor:3} therefore treat the higher-base question raised in \cite[Remark~3.5 and Discussion]{ortizmunoz2026}.
+
+Closure of π-finite types under dependent sums has direct antecedents. The agda-unimath library proves it for truncated π-finite types at separate universe levels, and Anel establishes closure properties of π-finite spaces in general \cite{agdaunimath2026,anel2025}. agda-unimath also formalizes finite-set cardinality and dependent-sum counting. In the snapshot I inspected I did not locate a rational-valued homotopy or groupoid cardinality, or a dependent-sum formula for such an invariant; the species documentation mentions groupoid cardinality informally. This comparison is tied to that snapshot and supports no claim to a first formalization. The numerical layer of my development builds on the finite-cardinality and finite-choice infrastructure of the Cubical library \cite{cubical2024}.
+
+\subsection*{Contributions}
+\addcontentsline{toc}{subsection}{Contributions}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  A constructive proof of Theorem~\ref{thm:1} for every \(n\geq1\), closed by natural-number recursion, for an intrinsically defined rational invariant, together with the bounded-level Corollary~\ref{cor:3} (§§3--8).
+\item
+  A representative-free method. I package finiteness and the cardinality equation as a single proposition before eliminating mere existence (§7.1). I define rational inversion through certified inverse packets (§3.2), and I separate coherent descent from finite counting by a raw transport quotient (§6.1).
+\item
+  Reusable results: hom-space finiteness without decidable identity (Lemma~\ref{lem:4}), a component--orbit equivalence for pointed connected bases with no truncation hypothesis (Lemma~\ref{lem:8}), finite-indexed additivity (Lemma~\ref{lem:10}), and stability under raising the truncation bound (Proposition~\ref{prop:6}).
+\item
+  Witness-independent agreement with independently defined groupoid and 2-type cardinalities, and examples combining nontrivial monodromy with nontrivial \(\pi_1\) and \(\pi_2\) (§§3.5, 10).
+\end{enumerate}
+
+\subsection*{Context}
+\addcontentsline{toc}{subsection}{Context}
+
+Finite gauge theory supplies natural π-finite spaces. For a finite group \(G\) and a closed surface \(\Sigma\), the groupoid cardinality of \(\operatorname{Map}(\Sigma,BG)\) is the partition function of untwisted two-dimensional Dijkgraaf--Witten theory \cite{dijkgraafwitten1990,fariamartinsporter2025}. For a finite 2-group \(\mathcal G\) the analogous mapping space \(\operatorname{Map}(\Sigma,B\mathcal G)\) is a π-finite 2-type whose mass \(\sum_{[f]}|\pi_2(X,f)|/|\pi_1(X,f)|\) is an instance of Quinn's finite-total-homotopy construction \cite{quinn1995}, as reconstructed by Faria Martins and Porter \cite{fariamartinsporter2007,fariamartinsporter2025}. Dependent-sum formulas are the numerical shadow of integrating along maps between such field spaces, and restriction maps of this kind usually have fibers at the same level as their base, which is the case Corollary~\ref{cor:3} covers. I formalize none of the gauge-theoretic structure: there are no field spaces, restriction maps or gluing operators in the artifact. Sati and Schreiber develop the quantization of higher gauge fields through linear ∞-local systems \cite{satischreiber2026localsystems,satischreiber2026quantization}. The invariant I study is a single rational number attached to a π-finite type, a much coarser object than their linear constructions.
+
+\section{Conventions and recursive finiteness}
+
+\subsection{Conventions}
+
+I work in univalent foundations with function extensionality, propositional and set truncations and the higher inductive types of Cubical Agda \cite{hottbook2013,vezzosi2021}. In the prose I follow the HoTT book's convention for \(n\)-types, in which an \(n\)-type has Agda h-level \(n+2\). The subscript in the Agda notation \agda{ST.∥ X ∥₂} for \(\pi_0X\) is therefore an h-level index and not a homotopy dimension. Three numberings meet in the formal development, and I fix them once in the following table.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright}p{0.2\linewidth}>{\raggedright}X>{\raggedright}X>{\raggedright\arraybackslash}p{0.27\linewidth}@{}}
+\toprule
+Mathematics & Base & Fibers & Agda statement\tabularnewline
+\midrule
+Theorem~\ref{thm:1} at level $n\geq1$ & π-finite $n$-type, \agda{PF n} & π-finite $(n-1)$-types, \agda{PF (n-1)} & \agda{FubiniStatement ℓ (n-1)}\tabularnewline
+Corollary~\ref{cor:3} & π-finite $m$-type, \agda{PF (suc m')} with $m=m'+1$ & π-finite $k$-types, \agda{PF k} & \agda{bounded-\allowbreak{}dependent-\allowbreak{}sum-\allowbreak{}formula}\tabularnewline
+\bottomrule
+\end{tabularx}
+\end{center}
+
+I write \(T(n)\) for Theorem~\ref{thm:1} at level \(n\), so that the code's stage \(k\) is \(T(k+1)\).
+
+\subsection{π-finiteness as geometric data}
+
+I define the predicate \agda{PF n X} by recursion on \(n\). At level zero it is finite-set structure. At a successor it supplies the truncation bound, finiteness of the set of components, and recursively finite loop spaces at every point:
+\begin{agdacode}
+PF : (n : ℕ) (X : Type ℓ) → Type ℓ
+PF zero X = isFinSet X
+PF (suc n) X = isOfHLevel (suc (suc (suc n))) X ×
+  (isFinSet ST.∥ X ∥₂ × ((x : X) → PF n (x ≡ x)))
+\end{agdacode}
+
+Every \agda{PF n X} is a proposition, since it is built from products and dependent products of propositions. Its fields contain geometric finite data and no numerical equation, so the cardinality laws proved later are consequences of the definition and are nowhere assumed. Equivalences transfer \agda{PF} recursively. An equivalence \(X\simeq Y\) moves the truncation bound, induces an equivalence of component sets, and induces equivalences of loop spaces at corresponding points. None of this requires transporting a cardinality formula along a path of types.
+
+Finiteness of components supplies exactly the decision that hom-spaces need, which is the first place where a choice is avoided.
+
+\begin{lem}[hom-space finiteness, \agda{PF-\allowbreak{}hom}]\label{lem:4}
+
+If \agda{PF (suc n) X} and \(x,y:X\), then \agda{PF n (x ≡ y)}.
+
+\end{lem}
+
+\begin{proof}
+
+I decide \([x]=[y]\) in the finite set \(\pi_0X\). In the negative case the hom-space is empty and hence π-finite. In the positive case the decision supplies only a mere path \(\|x=y\|\). An actual path \(p\) would give the equivalence \((x=x)\simeq(x=y)\) of concatenation with \(p\). Since the target \agda{PF n (x ≡ y)} is a proposition, truncation elimination produces it from the mere path.
+\end{proof}
+
+The proof chooses no path and never assumes decidable identity of \(X\). I use the same lemma later to make each lift type in the connected step π-finite (§5.1).
+
+\section{The intrinsic invariant}
+
+\subsection{Finite rational sums}
+
+A finite-set structure on \(A\) provides a natural number \(r\) and the mere existence of an equivalence \(A\simeq\mathsf{Fin}\,r\). I first evaluate a sum \(\sum_{a:A}f(a)\) in \(\mathbb Q\) along an explicit enumeration. Invariance of the evaluation under reindexing makes it weakly constant in the enumeration. A weakly constant map into a set factors through the propositional truncation \cite{kraus2017}, which in Agda is the eliminator \agda{PT.rec→Set}. The resulting sum satisfies extensionality, reindexing along equivalences, and reindexing along finite dependent sums. In the formalization the sum \agda{qsum} sits behind an \agda{abstract} boundary, and I export these laws as propositional equations (§9).
+
+\subsection{Certified positive inversion}
+
+The recursive definition must invert loop cardinalities without choosing a fraction representative for each rational. For \(q:\mathbb Q\), I let \agda{Positive q} be the propositional truncation of a representation \(q=a/d\) with \(a>0\) and \(d\) a positive natural number. The elimination targets a certified inverse packet,
+\begin{equation}\label{eq:3}
+\operatorname{CertifiedInverse}(q)
+ =\sum_{r:\mathbb Q}(qr=1)\times\operatorname{Positive}(r).
+\end{equation}
+
+Any two right inverses of \(q\) agree by commutative-monoid algebra, and equality in \(\mathbb Q\) and positivity are propositions, so the packet \eqref{eq:3} is a proposition. An explicit positive fraction has an explicit positive inverse. I define the function \agda{reciprocal} by eliminating a mere positive representation of \(q\) into \eqref{eq:3} and projecting the rational field.
+
+\begin{lem}[certified reciprocal]\label{lem:5}
+
+For each positive \(q\), \agda{reciprocal} satisfies the inverse law, is positive, does not depend on the positivity witness, and respects equality of its arguments. No rational inverse axiom and no choice of fraction is used.
+
+\end{lem}
+
+\subsection{Definition and positivity}
+
+For π-finiteness witnesses \(f\), I define the invariant by
+\begin{equation}\label{eq:4}
+\begin{aligned}
+\operatorname{hcard}_0(X;f)&=|X|\quad\text{in }\mathbb Q,\\
+\operatorname{wt}_{n+1,X}(x;f)
+ &=\frac{1}{\operatorname{hcard}_n(\Omega_xX;f_x)},\\
+\operatorname{hcard}_{n+1}(X;f)
+ &=\sum_{c\in\pi_0X}\operatorname{wt}_{n+1,X}(c;f),
+\end{aligned}
+\end{equation}
+where the point weight descends to components by set-truncation recursion. The reciprocal in the second line needs a positivity certificate for the lower-dimensional cardinality, and that certificate depends on the definition being given. I therefore define the cardinality, the point and component weights, and their positivity proofs in a single terminating mutual recursion on the dimension. A loop type is inhabited by reflexivity, so its lower-dimensional cardinality is positive and can be inverted. At a successor every component weight is positive, and a finite sum of positive terms over a merely inhabited index set is positive, which I prove by finite-set induction. Cardinality is nonnegative for every π-finite type and zero for an empty one.
+
+\subsection{Invariance and stability}
+
+Proof irrelevance of \agda{PF} makes the invariant independent of the finiteness witness. I prove equivalence invariance by recursion. An equivalence reindexes the component sum and induces actual loop equivalences that compare the lower cardinalities, and Lemma~\ref{lem:5} compares the resulting weights. For a connected type with a given point \(x\), evaluation at the single component gives
+\begin{equation}\label{eq:5}
+\operatorname{hcard}_{n+1}(X)=\operatorname{wt}_{n+1,X}(x),
+\end{equation}
+and the point serves to evaluate the invariant without entering its definition. Loop translation identifies the loops at any \(p:\Omega_xX\) with the loops at reflexivity, and iterating this observation through \eqref{eq:4} yields the reading \eqref{eq:2} of the weights.
+
+\begin{prop}[dimension stability, \agda{Generic\allowbreak{}Dimension\allowbreak{}Stability}]\label{prop:6}
+
+Raising the truncation bound preserves cardinality:
+\begin{agdacode}
+hcardN-raise : {n : ℕ} (f : PF n X)
+  → hcardN (suc n) (PF-raise {n = n} f) ≡ hcardN n f
+\end{agdacode}
+
+Moreover every contractible type has cardinality one, and a finite set has its ordinary cardinality at every level, for arbitrary supplied finiteness witnesses.
+
+\end{prop}
+
+\begin{proof}
+
+Raising leaves the component set unchanged and raises each loop witness recursively, so the two component sums have the same index set. At each component the weights are reciprocals of loop cardinalities that agree by the lower-dimensional instance of the proposition, and Lemma~\ref{lem:5} makes the reciprocals agree.
+\end{proof}
+
+The same argument shows that raising preserves each component weight, and I use this in the proof of Corollary~\ref{cor:3} (§8).
+
+\subsection{Agreement with the low-dimensional invariants}
+
+An earlier development, included unchanged in the artifact, treats groupoids and 2-types with separately defined finiteness records \agda{Pi\allowbreak{}Finite\allowbreak{}Groupoid} and \agda{Pi\allowbreak{}Finite2} and invariants \agda{hcard} and \agda{hcard2}, given as the sums of \(1/|x=x|\) and of \(|\pi_2(X,x)|/|\pi_1(X,x)|\) over components. Geometric bridge equivalences identify \agda{PF 1 X} with \agda{Pi\allowbreak{}Finite\allowbreak{}Groupoid X} and \agda{PF 2 X} with \agda{Pi\allowbreak{}Finite2 X}.
+
+\begin{prop}[low-dimensional agreement, \agda{Generic\allowbreak{}Low\allowbreak{}Dimensional}]\label{prop:7}
+
+For arbitrary witnesses on both sides,
+\begin{agdacode}
+hcardN1-hcard-any : (f : PF 1 X) (g : PiFiniteGroupoid X)
+  → hcardN 1 f ≡ hcard g
+
+hcardN2-hcard2-any : (f : PF 2 X) (g : PiFinite2 X)
+  → hcardN 2 f ≡ hcard2 g
+\end{agdacode}
+
+\end{prop}
+
+\begin{proof}
+
+In dimension one both point weights invert the same finite loop-set cardinality, and uniqueness of certified inverses identifies them. In dimension two, a bridge from the earlier development certifies that the older point weight inverts the groupoid cardinality of the loop space, and the dimension-one case identifies that cardinality with the generic one. Component induction and extensionality of finite sums finish both proofs.
+\end{proof}
+
+I prove the agreement and do not build it into \agda{PF} or into \eqref{eq:4}. It transfers the numerical examples of §10 to the generic invariant, while definitional computations that hold for the older witnesses stay specific to those witnesses.
+
+\section{Proof architecture and the seed}
+
+Let \(CT(n)\) denote the specialization of \(T(n)\) to pointed connected bases. The proof has the shape
+\begin{equation}\label{eq:6}
+T(1),\qquad
+T(n)\Longrightarrow CT(n+1)\Longrightarrow T(n+1).
+\end{equation}
+
+The first implication applies the lower-dimensional theorem to a family over \(\Omega_bB\), the loop-lift family of §5.1. The components of \(\Omega_bB\) are the elements of \(\pi_1(B,b)\), so this family has a disconnected base whenever the fundamental group is nontrivial. The first implication therefore needs the arbitrary-base theorem \(T(n)\), and its connected special case \(CT(n)\) would not suffice. The second implication removes the basepoint by decomposing an arbitrary base into components (§7), using a finite-indexed additivity law that I prove independently of the theorem. Neither implication is the theorem on its own, and §8 shows how a closed natural-number recursion assembles them.
+
+For the seed, consider a π-finite groupoid \(A\) and a family \(Q:A\to\mathcal U\) of finite sets. The total \(\sum_{a:A}Q(a)\) is a π-finite groupoid and
+\begin{equation}\label{eq:7}
+\operatorname{hcard}_1\!\left(\sum_{a:A}Q(a)\right)
+ =\sum_{[a]\in\pi_0A}\frac{|Q(a)|}{|a=a|}.
+\end{equation}
+
+Over a fixed component, the fiber of the component projection is the set of orbits of \((a=a)\) acting on \(Q(a)\), and automorphisms of a point of the total space correspond to stabilizers. Weighted orbit counting computes the sum of intrinsic weights over this fiber as \(|Q(a)|/|a=a|\), and finite dependent-sum reindexing assembles the local identities. I compare orbits by finite search over transporters and handle them by quotient descent, so no orbit representatives are chosen.
+
+The module \agda{Generic\allowbreak{}Fubini\allowbreak{}Seed} converts the actual total-finiteness witness supplied by the finite-set groupoid theorem, applies the finite-set Fubini mass law, and compares both sides with the generic invariant at dimension one. This proves \agda{Fubini\allowbreak{}Statement ℓ 0}, the formal statement of \(T(1)\), without assuming any total cardinality or recursive Fubini premise.
+
+\section{The connected successor step}
+
+Assume \(T(n)\) for some \(n\geq1\). Let \(B\) be a π-finite \((n+1)\)-type with a point \(b:B\) such that \(\pi_0B\) is contractible, and let \(P:B\to\mathcal U\) be a family of π-finite \(n\)-types. The goal is to construct π-finiteness data on \(E=\sum_BP\) and to prove
+\begin{equation}\label{eq:8}
+\operatorname{hcard}_{n+1}(E)
+ =\operatorname{hcard}_n(P(b))\,
+   \operatorname{hcard}_{n+1}(B).
+\end{equation}
+
+\subsection{Loop geometry and total finiteness}
+
+For \(x:P(b)\), the formalization uses the transport-lift family
+\begin{equation}\label{eq:9}
+Q_x(p)=(\mathsf{transport}^{P}_{p^{-1}}x=x),
+\qquad p:\Omega_bB,
+\end{equation}
+where the inverse follows the left-action convention of the library. Reindexing paths in a dependent sum by loop inversion gives an equivalence
+\begin{equation}\label{eq:10}
+\sum_{p:\Omega_bB}Q_x(p)\simeq\Omega_{(b,x)}E.
+\end{equation}
+
+The base of \eqref{eq:9} is a π-finite \(n\)-type, being a loop type of \(B\), and each \(Q_x(p)\) is a π-finite \((n-1)\)-type by Lemma~\ref{lem:4} applied in the π-finite \(n\)-type \(P(b)\). These are exactly the hypotheses of \(T(n)\), which therefore makes the left side of \eqref{eq:10} π-finite, and the equivalence transfers this to every loop type of the total. The total has the required truncation bound by closure of h-levels under dependent sums. Its component set is finite by the component--orbit equivalence of §6, since the fundamental group and the set of fiber components are both finite. These three constructions yield the finiteness witness \agda{connected-\allowbreak{}total-\allowbreak{}finite}, independently of the numerical calculation that follows.
+
+\subsection{Lift masses and uniform loop weights}
+
+Put
+\begin{equation}\label{eq:11}
+G=\pi_0\Omega_bB,\quad S=\pi_0P(b),\quad
+D=\operatorname{hcard}_{n-1}(\Omega^2_bB),\quad
+H_x=\operatorname{hcard}_{n-1}(\Omega_xP(b)).
+\end{equation}
+
+The finite group \(G\) acts on the finite set \(S\) by
+\begin{equation}\label{eq:12}
+\alpha([p])([x])=[\mathsf{transport}^{P}_{p^{-1}}x],
+\end{equation}
+and I write \(s_x\) for the order of the stabilizer of \([x]\). Identity classes make \(|G|\) and \(s_x\) positive, and reflexivity makes \(D\) and \(H_x\) positive. The cardinality of the lift type descends to a rational function \(L_x:G\to\mathbb Q\). When \(g\) fixes \([x]\), the lift space is merely inhabited. Its cardinality then equals \(H_x\), by equivalence invariance of hom-spaces and elimination into the proposition that the two rationals are equal. When \(g\) moves \([x]\), the lift space is empty and its cardinality is zero. Decidable equality in the finite set \(S\) turns this into a computation with finite support,
+\begin{equation}\label{eq:13}
+\sum_{g\in G}L_x(g)=s_xH_x.
+\end{equation}
+
+Loop translation gives \((p=p)\simeq(\mathsf{refl}_b=\mathsf{refl}_b)\) for every \(p:\Omega_bB\), so every component of the loop base has weight \(1/D\) and
+\begin{equation}\label{eq:14}
+\operatorname{hcard}_n(\Omega_bB)=\frac{|G|}{D}.
+\end{equation}
+
+Applying \(T(n)\) to the family \eqref{eq:9}, comparing along \eqref{eq:10}, and using the uniform weight and \eqref{eq:13} gives
+\begin{equation}\label{eq:15}
+\operatorname{hcard}_n(\Omega_{(b,x)}E)
+ =\sum_{g\in G}L_x(g)\,\frac1D
+ =\frac{s_xH_x}{D},
+\end{equation}
+and the certified inverse laws give the intrinsic point weight of the total,
+\begin{equation}\label{eq:16}
+\operatorname{wt}_{n+1,E}(b,x)
+ =\frac{D}{s_xH_x}
+ =\frac{D}{s_x}\,\operatorname{wt}_{n,P(b)}(x).
+\end{equation}
+
+The inference from \eqref{eq:15} to \eqref{eq:16} uses uniqueness of inverses of equal rational products together with the available positivity certificates, and it never requires a chosen fraction for a recursive cardinality.
+
+\section{Representative-free orbit assembly}
+
+\subsection{Classifying total components}
+
+\begin{lem}[component--orbit equivalence, \agda{Generic\allowbreak{}Monodromy}, \agda{Component\allowbreak{}Orbits}]\label{lem:8}
+
+For a pointed connected base and a family in the same universe, with no truncation hypothesis on either, there is an equivalence
+\begin{equation}\label{eq:17}
+e:\pi_0E\simeq S/G,
+\end{equation}
+with basepoint law \(e([(b,x)])=[[x]]\).
+
+\end{lem}
+
+\begin{proof}
+
+The construction starts from a raw set quotient of \(S\) whose relation is the mere existence of a loop transporting one fiber component to another. For \((c,x):E\), connectedness supplies \(\|c=b\|\). An actual path \(q:c=b\) gives a candidate orbit \([\mathsf{transport}_q[x]]\), and two such paths \(q,r\) differ by the loop \(q^{-1}\cdot r\), so transport composition relates their candidates in the raw quotient. The candidate map is thus weakly constant into a set and factors through the truncation, and set-truncation recursion supplies the forward map. The inverse sends a fiber component to its total component at \(b\) and descends through the quotient, because loop transport yields paths between the corresponding total points; equality in sets supplies the inverse laws. Comparing the raw quotient with the finite-group orbit quotient for the action \eqref{eq:12} gives \eqref{eq:17}.
+\end{proof}
+
+Finite search over \(G\) decides the transporter relation on \(S\), so the orbit quotient is a finite set, and this is the finiteness of total components used in §5.1. The construction produces no section of the quotient and no list of orbit representatives.
+
+\subsection{Descending and summing the weights}
+
+The fiber component weight \(w:S\to\mathbb Q\) defined by \eqref{eq:4} is invariant under monodromy, because transport preserves the recursive loop cardinalities and witness independence absorbs the change of finiteness data. Let \(\overline w\) be the descended weight on orbits. Stabilizer orders descend as well, since conjugate stabilizers have the same finite cardinality, and weighted orbit--stabilizer counting gives
+\begin{equation}\label{eq:18}
+\sum_{o\in S/G}\frac{\overline w(o)}{s(o)}
+ =\frac1{|G|}\sum_{z\in S}w(z).
+\end{equation}
+
+This identity follows from finite dependent-sum reindexing and the finite orbit--stabilizer equation without any choice of representatives. I extend \eqref{eq:16} to a comparison of total component weights under \(e^{-1}\) by quotient induction followed by set-truncation induction on the fiber. The motives are equalities of rationals and hence propositions, and the basepoint law reduces the generator case to the pointwise calculation. Equations \eqref{eq:16} to \eqref{eq:18} now give
+\begin{equation}\label{eq:19}
+\begin{aligned}
+\operatorname{hcard}_{n+1}(E)
+ &=D\sum_{o\in S/G}\frac{\overline w(o)}{s(o)}
+ =\frac D{|G|}\sum_{z\in S}w(z)
+ =\operatorname{hcard}_{n+1}(B)\,
+   \operatorname{hcard}_n(P(b)),
+\end{aligned}
+\end{equation}
+where the last step evaluates the base by \eqref{eq:5} as the reciprocal of \eqref{eq:14}. Commutativity gives \eqref{eq:8}.
+
+\begin{prop}[connected step, \agda{fubini-\allowbreak{}to-\allowbreak{}connected-\allowbreak{}successor}]\label{prop:9}
+
+\(T(n)\) implies \(CT(n+1)\) for every \(n\geq1\).
+
+\end{prop}
+
+\section{Arbitrary bases via components}
+
+\subsection{Bundling before eliminating}
+
+Fix \(n\geq1\), assume \(CT(n)\), and let \(B\) be a π-finite \(n\)-type with a family \(P\) of π-finite \((n-1)\)-types. Put \(C=\pi_0B\) and, for \(c:C\),
+\begin{equation}\label{eq:20}
+B_c=\sum_{b:B}([b]=c),\qquad
+E_c=\sum_{u:B_c}P(\mathsf{fst}(u)).
+\end{equation}
+
+The equality field is a proposition, so projection induces equivalences of path and loop spaces and \(B_c\) inherits the π-finiteness data of \(B\). The type \(B_c\) is merely inhabited, and its set of components is contractible, because mere paths lift through the propositional subtype and mere inhabitation can be eliminated into the proposition that \(\pi_0B_c\) is contractible. Loop-cardinality invariance, Lemma~\ref{lem:5} and connected evaluation \eqref{eq:5} give
+\begin{equation}\label{eq:21}
+\operatorname{hcard}_n(B_c)=w_B(c).
+\end{equation}
+
+The fiber mass \(b\mapsto\operatorname{hcard}_{n-1}(P(b))\) descends by set-truncation recursion to \(F:C\to\mathbb Q\). Given a point \(u:B_c\), the connected theorem produces the combined result
+\begin{equation}\label{eq:22}
+\sum_{t_c:\operatorname{PF}_n(E_c)}
+ \bigl(\operatorname{hcard}_n(E_c;t_c)=F(c)\,w_B(c)\bigr),
+\end{equation}
+where the component label of \(u\) rewrites the fiber factor and \eqref{eq:21} rewrites the base factor. The type \eqref{eq:22} is a proposition, since \agda{PF} is a proposition and so is equality of rationals. Eliminating the mere inhabitation of \(B_c\) into \eqref{eq:22} therefore produces the finiteness witness and the equation together, and no point of the component is ever selected. Packaging the data with the equation before eliminating is the device that makes the whole proof representative-free, and the same pattern appears in Lemma~\ref{lem:4} and in the lift masses of §5.2.
+
+\subsection{Finite-indexed additivity}
+
+\begin{lem}[finite-indexed additivity, \agda{Generic\allowbreak{}Geometry\allowbreak{}Indexed}, \agda{Generic\allowbreak{}Indexed\allowbreak{}Cardinality}]\label{lem:10}
+
+For a finite set \(A\) and a family of π-finite \(n\)-types \(X_a\), the total \(\sum_{a:A}X_a\) is a π-finite \(n\)-type and
+\begin{equation}\label{eq:23}
+\operatorname{hcard}_n\!\left(\sum_{a:A}X_a\right)
+ =\sum_{a:A}\operatorname{hcard}_n(X_a).
+\end{equation}
+
+\end{lem}
+
+\begin{proof}
+
+At level zero this is closure of finite sets under dependent sums. At a successor, the equivalence \(\pi_0(\sum_AX)\simeq\sum_{a:A}\pi_0X_a\) makes the components finite. Because \(A\) is a set its loop spaces are contractible, so the path equivalence for dependent sums identifies loops in the total with loops in the fibers. The same loop equivalences compare point weights, component induction extends the comparison along the component equivalence, and finite dependent-sum reindexing gives \eqref{eq:23}.
+\end{proof}
+
+Neither module assumes a connected Fubini theorem or the general theorem, so this step introduces no circularity.
+
+\subsection{Completing the theorem}
+
+There is a canonical equivalence \(E\simeq\sum_{c:C}E_c\). Its forward map sends \((b,x)\) to \(([b],((b,\mathsf{refl}),x))\), and its inverse forgets the label and the equality witness. For \(q:[b]=c\), the right-inverse path varies the component label along \(q\) and fills the equality field cubically. I apply Lemma~\ref{lem:10} to the family of components, with finiteness supplied by \eqref{eq:22}, to construct finiteness data on the split total, and I transfer them to \(E\). Equivalence invariance, \eqref{eq:23} and the equations in \eqref{eq:22} give
+\begin{equation}\label{eq:24}
+\operatorname{hcard}_n(E)
+ =\operatorname{hcard}_n\!\left(\sum_{c:C}E_c\right)
+ =\sum_{c:C}\operatorname{hcard}_n(E_c)
+ =\sum_{c:C}F(c)\,w_B(c).
+\end{equation}
+
+An empty base is handled by the same construction with an empty index set, and an empty fiber contributes zero through the cardinality of the empty type.
+
+\begin{prop}[components to general, \agda{connected-\allowbreak{}to-\allowbreak{}general}]\label{prop:11}
+
+\(CT(n)\) implies \(T(n)\) for every \(n\geq1\).
+
+\end{prop}
+
+\section{The closed theorem and the bounded corollary}
+
+The module \agda{Generic\allowbreak{}Fubini\allowbreak{}Interface} defines the componentwise fiber mass, the right-hand side of \eqref{eq:1} and the conclusion of the theorem at each stage, within a parameter module that keeps the dependencies explicit.
+\begin{agdacode}
+module _ {ℓ : Level} (n : ℕ) {B : Type ℓ}
+  (β : PF (suc n) B) (P : B → Type ℓ)
+  (φ : (b : B) → PF n (P b)) where
+
+  fiberMass : ST.∥ B ∥₂ → ℚ
+  fiberMass = ST.rec isSetℚ (λ b → hcardN n (φ b))
+
+  fubiniRHS : ℚ
+  fubiniRHS = qsum (_ , PF-components {n = suc n} β)
+    (λ c → Rat._·_ (fiberMass c) (componentWeightN {n = n} β c))
+
+  FubiniConclusion : Type ℓ
+  FubiniConclusion = Σ[ tf ∈ PF (suc n) (Σ B P) ]
+    (hcardN (suc n) tf ≡ fubiniRHS)
+\end{agdacode}
+
+The quantified statement at stage \(n\) is
+\begin{agdacode}
+FubiniStatement : (ℓ : Level) → ℕ → Type (ℓ-suc ℓ)
+FubiniStatement ℓ n = {B : Type ℓ} (β : PF (suc n) B)
+  (P : B → Type ℓ) (φ : (b : B) → PF n (P b))
+  → FubiniConclusion n β P φ
+\end{agdacode}
+and the module \agda{General\allowbreak{}Fubini} closes the induction \eqref{eq:6} by structural recursion on the natural number:
+\begin{agdacode}
+general-dependent-sum-theorem : {ℓ : Level} (k : ℕ)
+  → FubiniStatement ℓ k
+general-dependent-sum-theorem {ℓ = ℓ} zero = fubini-seed ℓ
+general-dependent-sum-theorem (suc k) = connected-to-general (suc k)
+  (fubini-to-connected-successor k (general-dependent-sum-theorem k))
+
+general-dependent-sum-formula : {ℓ : Level} (k : ℕ) {B : Type ℓ}
+  (β : PF (suc k) B) (P : B → Type ℓ) (φ : (b : B) → PF k (P b))
+  (total-fin : PF (suc k) (Σ B P))
+  → hcardN (suc k) total-fin ≡ fubiniRHS k β P φ
+general-dependent-sum-formula k β P φ total-fin =
+  hcardN-independent {n = suc k} total-fin
+    (general-dependent-sum-theorem k β P φ .fst)
+  ∙ general-dependent-sum-theorem k β P φ .snd
+\end{agdacode}
+
+The first export returns the finiteness data of the total together with the equation, and the second extends the equation to any supplied finiteness witness on the total by proof irrelevance. The two conditional steps, Propositions~\ref{prop:9} and~\ref{prop:11}, are discharged inside the recursion, so the exported theorem holds at a variable level and is not a finite list of low-dimensional cases.
+
+I prove Corollary~\ref{cor:3} in the module \agda{Generic\allowbreak{}Bounded\allowbreak{}Fubini}. An inductive relation \agda{m ≼ n} records lower bounds on levels, and iterated raising \agda{PF-\allowbreak{}raise*} lifts a witness along it. Proposition~\ref{prop:6} preserves cardinality along \agda{≼}, and the same reciprocal comparison preserves each component weight. The right-hand side of Theorem~\ref{thm:1} at the common level therefore equals the right-hand side computed at the original levels. The statement, with comments omitted, reads
+\begin{agdacode}
+module _ {ℓ : Level} {m k n : ℕ} (pm : m ≼ n) (pk : k ≼ n) {B : Type ℓ}
+  (β : PF (suc m) B) (P : B → Type ℓ) (φ : (b : B) → PF k (P b)) where
+
+  boundedFiberMass : ST.∥ B ∥₂ → ℚ
+  boundedFiberMass = ST.rec isSetℚ (λ b → hcardN k (φ b))
+
+  boundedRHS : ℚ
+  boundedRHS = qsum (_ , PF-components {n = suc m} β)
+    (λ c → Rat._·_ (boundedFiberMass c) (componentWeightN {n = m} β c))
+\end{agdacode}
+with the exported endpoints
+\begin{agdacode}
+  bounded-dependent-sum-theorem :
+    Σ[ tf ∈ PF (suc n) (Σ B P) ] (hcardN (suc n) tf ≡ boundedRHS)
+
+  bounded-dependent-sum-formula : (tf : PF (suc n) (Σ B P))
+    → hcardN (suc n) tf ≡ boundedRHS
+\end{agdacode}
+
+The common level \(n\) may be any bound for \(m\) and \(k\), and Proposition~\ref{prop:6} makes the resulting cardinality independent of that choice. The module also exports the same-level case \agda{same-\allowbreak{}level-\allowbreak{}dependent-\allowbreak{}sum-\allowbreak{}formula}, in which base and fibers are both π-finite \((m+1)\)-types. Base and fibers still lie in one universe.
+
+\section{Formalization design and scope}
+
+The new development consists of 24 modules and about 2,160 lines of Agda, checked with \agda{-\allowbreak{}-\allowbreak{}cubical -\allowbreak{}-\allowbreak{}safe} against Agda 2.6.4.3 and version 0.7 of the Cubical library. It reuses unchanged an earlier development of 134 modules for groupoids and 2-types, which supplies the seed and the low-dimensional comparisons. On the cloud machine I used, a cold check of the closed theorem with the stability and regression modules took about 205 seconds, starting from no interface files. A cold check of the closed theorem, the low-dimensional agreement and the retained earlier roots took about 480 seconds, and a cold check of Corollary~\ref{cor:3} with its dependency closure about 190 seconds.
+
+Three design decisions shaped the development. I placed finite rational sums behind an \agda{abstract} boundary, so downstream proofs see only the propositional laws of §3.1 and never unfold the enumeration-based evaluation. I handled large constructed finiteness witnesses the same way. Modules export comparison equations for them instead of exposing their records to unfolding, which keeps elaboration of the later stages manageable. The raw transport quotient of §6.1 separates the coherent topological descent from the finite counting of transporters. The certified inverse packets of §3.2 separate the existence of an inverse from any representation of it as a fraction. Together these choices trade unrestricted definitional computation for explicit propositional equalities. The trade is visible in the examples: an older witness for the Eilenberg--Mac Lane type \(K_2\) has a cardinality equation that holds by \agda{refl}, while the generic invariant reaches the same value only through Proposition~\ref{prop:7}.
+
+I pinned the toolchain to preserve the dependency interfaces and the witness-specific computations of the earlier development, and I have not tested compatibility with newer releases. The checks report nonfatal \agda{Unsupported\allowbreak{}Indexed\allowbreak{}Match} warnings in finite-index helpers and in the Cubical library, and one redundant-import warning in an earlier module.
+
+The formal scope is exactly that of Theorem~\ref{thm:1} and Corollary~\ref{cor:3}, with base, fibers and total in one universe. Several geometric transfers and invariance lemmas in the artifact allow distinct universes, but I do not export a separate-universe dependent-sum formula. The homotopy-group product \eqref{eq:2} is a mathematical reading obtained by iterating the loop calculation, and my formal comparisons with independently defined homotopy-group expressions stop at dimension two. The artifact constructs no gauge field spaces, boundary restriction maps or push--pull and gluing operators, and the motivation of §1 is not an implemented application. None of these limits adds a hypothesis to the theorem as stated.
+
+\section{Numerical examples}
+
+The examples below use finiteness witnesses from the earlier development. The bridge equivalences of §3.5 and the agreement of Proposition~\ref{prop:7} identify their masses with the generic invariant. They therefore illustrate Theorem~\ref{thm:1} at \(n=2\), and I make no claim that the older proof terms reduce definitionally as generic expressions.
+
+\subsection{An Eilenberg--Mac Lane example}
+
+For the Cubical Eilenberg--Mac Lane type \(K_2=\mathrm{EM}\,C_2\,2\), an independently proved equivalence \(\mathsf{Bool}\simeq\Omega^2K_2\) gives \(K_2\) mass two. The path family over \(K_2\) has groupoid fibers of mass one half and a contractible total of mass one. The constant Boolean family gives a disconnected total of mass four:
+\begin{equation}\label{eq:25}
+1=\tfrac12\cdot2,\qquad 4=2\cdot2.
+\end{equation}
+
+For the stored witness of the earlier development the base mass holds by reflexivity,
+\begin{agdacode}
+K₂-base-mass-by-refl : hcard2 K₂-finite ≡ two
+K₂-base-mass-by-refl = refl
+\end{agdacode}
+where \agda{two} is \agda{[ pos 2 / (1+ 0) ]}. This definitional equation belongs to \agda{hcard2} and that witness; the generic invariant reaches the value through \agda{hcard\allowbreak{}N2-\allowbreak{}hcard2-\allowbreak{}any}.
+
+\subsection{Tautological families and monodromy}
+
+Let \(B\) be \(\mathsf{FinSetOfCard}(\ell_0,2)\), the library model of \(\mathsf{BAut}(\mathsf{Fin}\,2)\), and let \(P(X)=\mathsf{Lift}(\mathsf{carrier}(X))\) be the tautological family, lifted into the universe of the base. Connectedness and univalence identify base loops with permutations. The base therefore has mass one half and each fiber mass two, and the total has
+\begin{equation}\label{eq:26}
+\operatorname{hcard}_2\!\left(\sum_{X:B}P(X)\right)
+ =2\cdot\tfrac12=1.
+\end{equation}
+
+The loop induced by Boolean negation swaps the two fiber components under the action \eqref{eq:12}, so the family has nonconstant monodromy. The endpoints \agda{total2-\allowbreak{}mass-\allowbreak{}one-\allowbreak{}for} and \agda{swap-\allowbreak{}component-\allowbreak{}action-\allowbreak{}nontrivial} prove the equation for arbitrary total witnesses and the nontriviality of the action. The same interface gives a three-element tautological total of mass \(3\cdot\tfrac16=\tfrac12\), a case with fibers of cardinality three.
+
+\subsection{Disconnected and empty bases}
+
+For the discrete base \(\mathsf{Bool}\) with \(P(\mathsf{false})=\mathsf{Unit}\) and \(P(\mathsf{true})=\mathsf{Bool}\), both component weights are one and
+\begin{equation}\label{eq:27}
+\operatorname{hcard}_2\!\left(\sum_{b:\mathsf{Bool}}P(b)\right)
+ =1\cdot1+2\cdot1=3,
+\end{equation}
+proved by \agda{heterogeneous-\allowbreak{}total-\allowbreak{}mass-\allowbreak{}three-\allowbreak{}for} and \agda{heterogeneous-\allowbreak{}total-\allowbreak{}mass-\allowbreak{}three}. For the empty base and the vacuous family, \agda{empty-\allowbreak{}total-\allowbreak{}mass-\allowbreak{}zero-\allowbreak{}for} and \agda{empty-\allowbreak{}total-\allowbreak{}mass-\allowbreak{}zero} give total mass zero as an empty component sum.
+
+\subsection{Higher homotopy and monodromy together}
+
+Take
+\begin{equation}\label{eq:28}
+B=\mathsf{BAut}(\mathsf{Fin}\,2)\times\mathsf{Lift}\,K_2,
+\qquad P(X,k)=\mathsf{Lift}(\mathsf{carrier}(X)).
+\end{equation}
+
+The family is constant along \(K_2\) and has genuine monodromy along the first factor. Applying the earlier theorem to the reversed product with constant groupoid fibers and transferring along the swap of factors gives base mass \(\tfrac12\cdot2=1\), and applying it to \eqref{eq:28} gives
+\begin{equation}\label{eq:29}
+\operatorname{hcard}_2\!\left(\sum_{(X,k):B}P(X,k)\right)
+ =2\cdot1=2,
+\end{equation}
+for every supplied total witness, by \agda{mixed-\allowbreak{}total-\allowbreak{}mass-\allowbreak{}two-\allowbreak{}for}. The loop \((\mathsf{swap},\mathsf{refl})\) swaps the two fiber components. Inclusion and projection of the \(K_2\) factor give a retraction on second loop spaces that preserves two distinct second-loop classes. Projection to the first factor exhibits a nonidentity first-loop class. Nontrivial \(\pi_1\), nontrivial \(\pi_2\) and component monodromy are thus certified independently of the rational mass. The example asserts no nontrivial action along \(K_2\) and no classification of the homotopy groups.
+
+\subsection{Uniform examples in every dimension}
+
+The module \agda{Generic\allowbreak{}Checks} applies \agda{general-\allowbreak{}dependent-\allowbreak{}sum-\allowbreak{}theorem k} to the Boolean family of §10.3 at every stage \(k\). It proves that both the right-hand side and the constructed total have mass three, and that the total equation holds for arbitrary witnesses. The empty-base family has mass zero at every stage. The endpoints \agda{heterogeneous-\allowbreak{}T3-\allowbreak{}mass-\allowbreak{}three} and \agda{empty-\allowbreak{}T3-\allowbreak{}mass-\allowbreak{}zero} instantiate these at \(k=2\), that is, for \(T(3)\). These spaces are discrete, so they exercise the closed theorem at higher indices without providing nontrivial third homotopy. Unit and Boolean types have masses one and two at every level.
+
+\section{Conclusion}
+
+The dependent-sum formula for homotopy cardinality can be derived constructively for every truncation level without choosing points, orbits or fractions. Two conditions make this possible: the induction is carried for arbitrary bases, and every elimination of mere existence targets a proposition that already contains the equation to be proved. Three extensions seem natural to me. A separate-universe version needs mostly bookkeeping, since much of the geometry already crosses universes. A formal general-\(n\) comparison with the homotopy-group product \eqref{eq:2} would complete the link with the classical definition. The most interesting direction formalizes restriction maps between finite mapping spaces, so that Corollary~\ref{cor:3} becomes an actual computation of finite gauge-theoretic masses rather than a motivating analogy.
+
+\section*{Use of AI tools}
+\addcontentsline{toc}{section}{Use of AI tools}
+
+{[}To be added before submission: a methods-level description of AI use in the research, formalization and writing, as required by the target venue, together with the author's statement of responsibility.{]}
+
+\appendix
+
+\section{Proof artifact and reproduction}
+
+\subsection{Source map}
+
+The local proof modules use \agda{-\allowbreak{}-\allowbreak{}cubical -\allowbreak{}-\allowbreak{}safe}. \agda{Generic\allowbreak{}Finite} defines recursive finiteness, raising and Lemma~\ref{lem:4}. \agda{Generic\allowbreak{}Rational}, \agda{Generic\allowbreak{}Positive\allowbreak{}Sum} and \agda{Generic\allowbreak{}Cardinality} construct certified inversion, finite-sum positivity and the terminating invariant. \agda{Generic\allowbreak{}Geometry\allowbreak{}Bridges} and \agda{Generic\allowbreak{}Low\allowbreak{}Dimensional} compare the earlier predicates and invariants (Proposition~\ref{prop:7}), and \agda{Generic\allowbreak{}Dimension\allowbreak{}Stability} proves Proposition~\ref{prop:6}.
+
+\agda{Generic\allowbreak{}Fubini\allowbreak{}Interface} states the stage interfaces, and \agda{Generic\allowbreak{}Fubini\allowbreak{}Seed} proves \(T(1)\). \agda{Generic\allowbreak{}Monodromy} and \agda{Component\allowbreak{}Orbits} construct the representative-free component--orbit equivalence (Lemma~\ref{lem:8}). \agda{Generic\allowbreak{}Loop\allowbreak{}Geometry}, \agda{Generic\allowbreak{}Lift\allowbreak{}Mass}, \agda{Generic\allowbreak{}Loop\allowbreak{}Weights}, \agda{Generic\allowbreak{}Support\allowbreak{}Sum} and \agda{Generic\allowbreak{}Unit\allowbreak{}Arithmetic} provide the successor calculation assembled in \agda{Generic\allowbreak{}Connected\allowbreak{}Step} (Proposition~\ref{prop:9}). \agda{Generic\allowbreak{}Geometry\allowbreak{}Components} and \agda{Generic\allowbreak{}Components\allowbreak{}Cardinality} handle the geometry and mass of components, \agda{Generic\allowbreak{}Geometry\allowbreak{}Indexed} and \agda{Generic\allowbreak{}Indexed\allowbreak{}Cardinality} prove Lemma~\ref{lem:10}, and \agda{Generic\allowbreak{}Disconnected} proves Proposition~\ref{prop:11}. \agda{General\allowbreak{}Fubini} closes the recursion, \agda{Generic\allowbreak{}Bounded\allowbreak{}Fubini} proves Corollary~\ref{cor:3}, and \agda{Generic\allowbreak{}Checks} contains the uniform examples of §10.5. The earlier development of 134 modules and two reproduction umbrellas is included unchanged.
+
+\subsection{Reproduction}
+
+The development is pinned to Agda 2.6.4.3 and to the Cubical library 0.7 at commit \agda{d69d74c8da03c70325718f96d578d51b622e1dbf}, whose sources are included in the artifact. Each check copies the sources to a fresh directory, starts with no interface files, isolates \agda{HOME}, disables library resolution, and runs \agda{agda -\allowbreak{}-\allowbreak{}cubical -\allowbreak{}-\allowbreak{}safe -\allowbreak{}-\allowbreak{}no-\allowbreak{}libraries -\allowbreak{}-\allowbreak{}ignore-\allowbreak{}interfaces}. A replay of \agda{General\allowbreak{}Fubini}, \agda{Generic\allowbreak{}Low\allowbreak{}Dimensional} and an umbrella of fifteen retained earlier roots completed with exit status zero, as did a separate replay of \agda{Generic\allowbreak{}Checks}. I checked \agda{Generic\allowbreak{}Bounded\allowbreak{}Fubini} against its dependency closure in a fresh directory with no interface files, an isolated \agda{HOME} and library resolution disabled, and it also completed with exit status zero. The artifact includes commands, source hashes and complete logs, together with a script \agda{REPLAY.py} that accepts an independently installed Agda 2.6.4.3. These checks isolate the sources from cached interfaces and libraries; they do not bootstrap the compiler or fix the operating system image.
+
+\subsection{Availability}
+
+The formalization, including the pinned Cubical library sources, the replay script and the logs of the checks described in §A.2, is archived on Zenodo at \url{https://doi.org/10.5281/zenodo.24619560} under {[}LICENSE: to be chosen by the author before publication{]}.
+
+\bibliographystyle{alphaurl}
+\bibliography{references}
+
+\end{document}

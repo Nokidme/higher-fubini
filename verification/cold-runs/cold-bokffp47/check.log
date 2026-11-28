@@ -1,0 +1,2763 @@
+Checking ColdPackageReproduction (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/ColdPackageReproduction.agda).
+ Checking GenericBoundedFubini (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/GenericBoundedFubini.agda).
+  Checking Cubical.Foundations.Prelude (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Foundations/Prelude.agda).
+   Checking Cubical.Core.Primitives (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Core/Primitives.agda).
+  Checking Cubical.Foundations.HLevels (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Foundations/HLevels.agda).
+   Checking Cubical.Foundations.Function (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Foundations/Function.agda).
+   Checking Cubical.Foundations.Structure (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Foundations/Structure.agda).
+    Checking Cubical.Core.Everything (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Core/Everything.agda).
+     Checking Cubical.Core.Glue (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Core/Glue.agda).
+   Checking Cubical.Functions.FunExtEquiv (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Functions/FunExtEquiv.agda).
+    Checking Cubical.Foundations.CartesianKanOps (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Foundations/CartesianKanOps.agda).
+     Checking Cubical.Foundations.GroupoidLaws (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Foundations/GroupoidLaws.agda).
+     Checking Cubical.Foundations.Transport (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Foundations/Transport.agda).
+      Checking Cubical.Foundations.Equiv (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Foundations/Equiv.agda).
+       Checking Cubical.Foundations.Isomorphism (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Foundations/Isomorphism.agda).
+        Checking Cubical.Foundations.Equiv.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Foundations/Equiv/Base.agda).
+       Checking Cubical.Data.Sigma.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Sigma/Base.agda).
+        Checking Cubical.HITs.PropositionalTruncation.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation/Base.agda).
+      Checking Cubical.Foundations.Univalence (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Foundations/Univalence.agda).
+       Checking Cubical.Reflection.StrictEquiv (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Reflection/StrictEquiv.agda).
+        Checking Cubical.Data.List.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/List/Base.agda).
+         Checking Cubical.Data.Maybe.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Maybe/Base.agda).
+         Checking Cubical.Data.Nat.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Nat/Base.agda).
+          Checking Cubical.Data.Nat.Literals (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Nat/Literals.agda).
+           Checking Cubical.Data.Unit.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Unit/Base.agda).
+          Checking Cubical.Data.Bool.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Bool/Base.agda).
+           Checking Cubical.Data.Empty (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Empty.agda).
+            Checking Cubical.Data.Empty.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Empty/Base.agda).
+            Checking Cubical.Data.Empty.Properties (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Empty/Properties.agda).
+           Checking Cubical.Data.Sum.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Sum/Base.agda).
+            Checking Cubical.Relation.Nullary.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Relation/Nullary/Base.agda).
+             Checking Cubical.Functions.Fixpoint (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Functions/Fixpoint.agda).
+        Checking Cubical.Reflection.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Reflection/Base.agda).
+    Checking Cubical.Data.Vec.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Vec/Base.agda).
+     Checking Cubical.Data.Nat (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Nat.agda).
+      Checking Cubical.Data.Nat.Properties (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Nat/Properties.agda).
+       Checking Cubical.Data.Sigma (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Sigma.agda).
+        Checking Cubical.Data.Sigma.Properties (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Sigma/Properties.agda).
+         Checking Cubical.Foundations.Equiv.HalfAdjoint (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Foundations/Equiv/HalfAdjoint.agda).
+         Checking Cubical.Foundations.Path (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Foundations/Path.agda).
+         Checking Cubical.Relation.Nullary (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Relation/Nullary.agda).
+          Checking Cubical.Relation.Nullary.Properties (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Relation/Nullary/Properties.agda).
+     Checking Cubical.Data.FinData.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Base.agda).
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Base.agda:44,1-47,24
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of _==_
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Base.agda:44,1-47,24
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of _==_
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Base.agda:44,1-47,24
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of _==_
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Base.agda:44,1-47,24
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of _==_
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Base.agda:54,1-55,20
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of predFin
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Base.agda:54,1-55,20
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of predFin
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Base.agda:67,1-69,53
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of elim
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Base.agda:67,1-69,53
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of elim
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Base.agda:84,1-86,56
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of _++Fin_
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Base.agda:84,1-86,56
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of _++Fin_
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Vec/Base.agda:30,1-18
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of head
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Vec/Base.agda:33,1-19
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of tail
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Vec/Base.agda:45,1-46,72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of zipWith
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Vec/Base.agda:45,1-46,72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of zipWith
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Vec/Base.agda:45,1-46,72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of zipWith
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Vec/Base.agda:45,1-46,72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of zipWith
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Vec/Base.agda:49,1-50,56
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of foldr
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Vec/Base.agda:49,1-50,56
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of foldr
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Vec/Base.agda:65,1-66,38
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of lookup
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Vec/Base.agda:65,1-66,38
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of lookup
+    Checking Cubical.Data.Vec.NAry (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Vec/NAry.agda).
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Vec/NAry.agda:36,34-49
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of .extendedlambda0
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Vec/NAry.agda:37,34-94
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Functions/FunExtEquiv.agda:93,1-94,84
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of nAryFunExt⁻
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Functions/FunExtEquiv.agda:93,1-94,84
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of nAryFunExt⁻
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Functions/FunExtEquiv.agda:110,3-111,86
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of rinv
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Functions/FunExtEquiv.agda:110,3-111,86
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of rinv
+   Checking Cubical.Foundations.Pointed.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Foundations/Pointed/Base.agda).
+  Checking Cubical.Data.FinSet.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinSet/Base.agda).
+   Checking Cubical.HITs.PropositionalTruncation (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation.agda).
+    Checking Cubical.HITs.PropositionalTruncation.Properties (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda).
+     Checking Cubical.Data.Sum (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Sum.agda).
+      Checking Cubical.Data.Sum.Properties (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Sum/Properties.agda).
+       Checking Cubical.Functions.Embedding (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Functions/Embedding.agda).
+        Checking Cubical.Foundations.Equiv.Properties (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Foundations/Equiv/Properties.agda).
+        Checking Cubical.Foundations.Powerset (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Foundations/Powerset.agda).
+        Checking Cubical.Functions.Fibration (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Functions/Fibration.agda).
+        Checking Cubical.Structures.Axioms (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Structures/Axioms.agda).
+         Checking Cubical.Foundations.SIP (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Foundations/SIP.agda).
+     Checking Cubical.Data.FinData (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData.agda).
+      Checking Cubical.Data.FinData.Properties (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda).
+       Checking Cubical.Data.Nat.Order (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Nat/Order.agda).
+        Checking Cubical.Induction.WellFounded (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Induction/WellFounded.agda).
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Nat/Order.agda:503,20-48
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Nat/Order.agda:506,1-508,83
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of ≤'IsPropValued
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Nat/Order.agda:506,1-508,83
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of ≤'IsPropValued
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Nat/Order.agda:506,1-508,83
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of ≤'IsPropValued
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Nat/Order.agda:506,1-508,83
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of ≤'IsPropValued
+       Checking Cubical.Data.Maybe (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Maybe.agda).
+        Checking Cubical.Data.Maybe.Properties (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Maybe/Properties.agda).
+         Checking Cubical.Data.Unit (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Unit.agda).
+          Checking Cubical.Data.Unit.Properties (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Unit/Properties.agda).
+           Checking Cubical.Data.Prod.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Prod/Base.agda).
+       Checking Cubical.Structures.Pointed (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Structures/Pointed.agda).
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:36,1-37,81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of toℕ<n
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:36,1-37,81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of toℕ<n
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:65,1-66,72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of fromToId'
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:65,1-66,72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of fromToId'
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:69,1-72,68
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of inj-toℕ
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:69,1-72,68
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of inj-toℕ
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:69,1-72,68
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of inj-toℕ
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:69,1-72,68
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of inj-toℕ
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:69,1-72,68
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of inj-toℕ
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:69,1-72,68
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of inj-toℕ
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:81,1-82,29
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of isContrFin1
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:81,1-82,29
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of isContrFin1
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:85,1-86,47
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of injSucFin
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:85,1-86,47
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of injSucFin
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:85,1-86,47
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of injSucFin
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:85,1-86,47
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of injSucFin
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:91,1-106,46
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: it relies on higher-dimensional unification, which is not
+        yet supported
+
+when checking the definition of injSucFinP
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:91,1-106,46
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: it relies on higher-dimensional unification, which is not
+        yet supported
+
+when checking the definition of injSucFinP
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:91,1-106,46
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of injSucFinP
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:91,1-106,46
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of injSucFinP
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:91,1-106,46
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of injSucFinP
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:91,1-106,46
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of injSucFinP
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:91,1-106,46
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: it relies on higher-dimensional unification, which is not
+        yet supported
+
+when checking the definition of injSucFinP
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:91,1-106,46
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: it relies on higher-dimensional unification, which is not
+        yet supported
+
+when checking the definition of injSucFinP
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:91,1-106,46
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: it relies on higher-dimensional unification, which is not
+        yet supported
+
+when checking the definition of injSucFinP
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:91,1-106,46
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: it relies on higher-dimensional unification, which is not
+        yet supported
+
+when checking the definition of injSucFinP
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:109,1-114,42
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of discreteFin
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:109,1-114,42
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of discreteFin
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:109,1-114,42
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of discreteFin
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:109,1-114,42
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of discreteFin
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:124,21-127,4
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of .extendedlambda0
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:124,21-127,4
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of .extendedlambda0
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:120,1-127,4
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of isWeaken?
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:120,1-127,4
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of isWeaken?
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:120,1-127,4
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of isWeaken?
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:120,1-127,4
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of isWeaken?
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:168,1-171,66
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of genδ-FinVec
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:168,1-171,66
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of genδ-FinVec
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:168,1-171,66
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of genδ-FinVec
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:168,1-171,66
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of genδ-FinVec
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:189,1-190,71
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of enum∘toℕ
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:189,1-190,71
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of enum∘toℕ
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:226,1-228,75
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinAssoc
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:226,1-228,75
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinAssoc
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:232,1-234,67
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinRid
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:232,1-234,67
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinRid
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:238,1-241,70
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinElim
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:238,1-241,70
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinElim
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:245,1-247,71
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinPres∈
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:245,1-247,71
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinPres∈
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:260,1-267,42
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of finSucMaybeIso
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:260,1-267,42
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of finSucMaybeIso
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:260,1-267,42
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of finSucMaybeIso
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:260,1-267,42
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of finSucMaybeIso
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:279,2-282,48
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of fun
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:279,2-282,48
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of fun
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:289,2-291,52
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of inv
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:289,2-291,52
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of inv
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:294,2-298,93
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ret
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:294,2-298,93
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ret
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:301,2-307,28
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of sec
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:301,2-307,28
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of sec
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:314,2-315,62
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinInl
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:314,2-315,62
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinInl
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:327,2-334,50
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of sucProdToSumIso
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:327,2-334,50
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of sucProdToSumIso
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:327,2-334,50
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of sucProdToSumIso
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:327,2-334,50
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of sucProdToSumIso
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:356,34-64
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of .extendedlambda5
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:356,34-64
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of .extendedlambda5
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:371,34-72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of .extendedlambda5
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:371,34-72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of .extendedlambda5
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:67,50-86
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda0
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:67,50-86
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda0
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:84,53-89
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda0
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:84,53-89
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda0
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:126,19-55
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda0
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:126,19-55
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda0
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:127,39-72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda0
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:127,39-72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda0
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:128,32-68
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:128,32-68
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:129,39-72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:129,39-72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:130,43-74
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda2
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:130,43-74
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda2
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:133,24-55
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:133,24-55
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:135,48-81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:135,48-81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:122,20-53
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:122,20-53
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+    Checking Cubical.HITs.PropositionalTruncation.MagicTrick (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation/MagicTrick.agda).
+     Checking Cubical.Foundations.Pointed (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Foundations/Pointed.agda).
+      Checking Cubical.Foundations.Pointed.Properties (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Foundations/Pointed/Properties.agda).
+      Checking Cubical.Foundations.Pointed.FunExt (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Foundations/Pointed/FunExt.agda).
+       Checking Cubical.Foundations.Pointed.Homotopy (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Foundations/Pointed/Homotopy.agda).
+        Checking Cubical.Foundations.Equiv.Fiberwise (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Foundations/Equiv/Fiberwise.agda).
+        Checking Cubical.Homotopy.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Homotopy/Base.agda).
+      Checking Cubical.Foundations.Pointed.Homogeneous (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Foundations/Pointed/Homogeneous.agda).
+   Checking Cubical.Data.Fin (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Fin.agda).
+    Checking Cubical.Data.Fin.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Fin/Base.agda).
+     Checking Cubical.Data.Nat.Order.Recursive (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Nat/Order/Recursive.agda).
+    Checking Cubical.Data.Fin.Properties (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Fin/Properties.agda).
+     Checking Cubical.Functions.Surjection (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Functions/Surjection.agda).
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Fin/Properties.agda:604,1-606,55
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of FinData→Fin
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Fin/Properties.agda:604,1-606,55
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of FinData→Fin
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Fin/Properties.agda:623,1-625,95
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of retFin
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Fin/Properties.agda:623,1-625,95
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of retFin
+    Checking Cubical.Data.Fin.Literals (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Fin/Literals.agda).
+   Checking Cubical.Data.SumFin (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/SumFin.agda).
+    Checking Cubical.Data.SumFin.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/SumFin/Base.agda).
+    Checking Cubical.Data.SumFin.Properties (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/SumFin/Properties.agda).
+     Checking Cubical.Data.Bool (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Bool.agda).
+      Checking Cubical.Data.Bool.Properties (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Bool/Properties.agda).
+       Checking Cubical.Functions.Involution (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Functions/Involution.agda).
+     Checking Cubical.Data.Fin.LehmerCode (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Fin/LehmerCode.agda).
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Fin/LehmerCode.agda:121,26-41
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of .extendedlambda0
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Fin/LehmerCode.agda:125,35-58
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Fin/LehmerCode.agda:126,35-55
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda2
+  Checking Cubical.Data.Rationals.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Rationals/Base.agda).
+   Checking Cubical.Data.NatPlusOne (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/NatPlusOne.agda).
+    Checking Cubical.Data.NatPlusOne.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/NatPlusOne/Base.agda).
+    Checking Cubical.Data.NatPlusOne.Properties (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/NatPlusOne/Properties.agda).
+   Checking Cubical.Data.Int (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Int.agda).
+    Checking Cubical.Data.Int.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Int/Base.agda).
+    Checking Cubical.Data.Int.Properties (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Int/Properties.agda).
+   Checking Cubical.HITs.SetQuotients (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/SetQuotients.agda).
+    Checking Cubical.HITs.SetQuotients.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/SetQuotients/Base.agda).
+    Checking Cubical.HITs.SetQuotients.Properties (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/SetQuotients/Properties.agda).
+     Checking Cubical.Relation.Binary.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Relation/Binary/Base.agda).
+      Checking Cubical.Functions.Logic (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Functions/Logic.agda).
+     Checking Cubical.HITs.TypeQuotients (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/TypeQuotients.agda).
+      Checking Cubical.HITs.TypeQuotients.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/TypeQuotients/Base.agda).
+      Checking Cubical.HITs.TypeQuotients.Properties (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/TypeQuotients/Properties.agda).
+     Checking Cubical.HITs.SetTruncation (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/SetTruncation.agda).
+      Checking Cubical.HITs.SetTruncation.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/SetTruncation/Base.agda).
+      Checking Cubical.HITs.SetTruncation.Properties (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/SetTruncation/Properties.agda).
+  Checking Cubical.Data.Rationals.Properties (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Rationals/Properties.agda).
+  Checking OpaqueRationalSums (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/OpaqueRationalSums.agda).
+   Checking Cubical.Data.FinSet.Induction (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinSet/Induction.agda).
+    Checking Cubical.Data.FinSet.Properties (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinSet/Properties.agda).
+     Checking Cubical.Relation.Nullary.HLevels (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Relation/Nullary/HLevels.agda).
+    Checking Cubical.Data.FinSet.Constructors (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinSet/Constructors.agda).
+     Checking Cubical.Data.FinSet.FiniteChoice (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinSet/FiniteChoice.agda).
+   Checking GroupoidCardinality (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/GroupoidCardinality.agda).
+    Checking Cubical.Algebra.CommMonoid.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Algebra/CommMonoid/Base.agda).
+     Checking Cubical.Algebra.Monoid (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Algebra/Monoid.agda).
+      Checking Cubical.Algebra.Monoid.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Algebra/Monoid/Base.agda).
+       Checking Cubical.Algebra.Semigroup (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Algebra/Semigroup.agda).
+        Checking Cubical.Algebra.Semigroup.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Algebra/Semigroup/Base.agda).
+         Checking Cubical.Reflection.RecordEquiv (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Reflection/RecordEquiv.agda).
+          Checking Cubical.Data.List (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/List.agda).
+           Checking Cubical.Data.List.Properties (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/List/Properties.agda).
+         Checking Cubical.Displayed.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Displayed/Base.agda).
+          Checking Cubical.Relation.Binary (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Relation/Binary.agda).
+           Checking Cubical.Relation.Binary.Properties (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Relation/Binary/Properties.agda).
+         Checking Cubical.Displayed.Auto (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Displayed/Auto.agda).
+          Checking Cubical.Displayed.Subst (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Displayed/Subst.agda).
+          Checking Cubical.Displayed.Morphism (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Displayed/Morphism.agda).
+          Checking Cubical.Displayed.Constant (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Displayed/Constant.agda).
+          Checking Cubical.Displayed.Function (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Displayed/Function.agda).
+           Checking Cubical.Functions.Implicit (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Functions/Implicit.agda).
+           Checking Cubical.Displayed.Sigma (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Displayed/Sigma.agda).
+          Checking Cubical.Displayed.Generic (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Displayed/Generic.agda).
+          Checking Cubical.Displayed.Unit (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Displayed/Unit.agda).
+          Checking Cubical.Displayed.Universe (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Displayed/Universe.agda).
+         Checking Cubical.Displayed.Record (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Displayed/Record.agda).
+          Checking Cubical.Displayed.Properties (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Displayed/Properties.agda).
+          Checking Cubical.Displayed.Prop (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Displayed/Prop.agda).
+    Checking FiniteGroupoid (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/FiniteGroupoid.agda).
+     Checking Cubical.Data.FinSet.Cardinality (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinSet/Cardinality.agda).
+    Checking FiniteSums (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/FiniteSums.agda).
+     Checking Cubical.Algebra.Monoid.BigOp (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Algebra/Monoid/BigOp.agda).
+    Checking BigSumReindex (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda).
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:21,1-23,53
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:21,1-23,53
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:21,1-23,53
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:21,1-23,53
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:25,1-29,81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:25,1-29,81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:25,1-29,81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:25,1-29,81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:25,1-29,81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:25,1-29,81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:25,1-29,81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:25,1-29,81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:25,1-29,81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:25,1-29,81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:33,1-36,70
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-not
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:33,1-36,70
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-not
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:33,1-36,70
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-not
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:33,1-36,70
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-not
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:33,1-36,70
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-not
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:33,1-36,70
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-not
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:38,1-42,100
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-punch
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:38,1-42,100
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-punch
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:38,1-42,100
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-punch
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:38,1-42,100
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-punch
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:38,1-42,100
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-punch
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:38,1-42,100
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-punch
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:38,1-42,100
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-punch
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:38,1-42,100
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-punch
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:38,1-42,100
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-punch
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:38,1-42,100
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-punch
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:44,1-47,117
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch-delete
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:44,1-47,117
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch-delete
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:44,1-47,117
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch-delete
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:44,1-47,117
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch-delete
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:44,1-47,117
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch-delete
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:44,1-47,117
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch-delete
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:49,1-54,89
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-inj
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:49,1-54,89
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-inj
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:49,1-54,89
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-inj
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:49,1-54,89
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-inj
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:49,1-54,89
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-inj
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:49,1-54,89
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-inj
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:49,1-54,89
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-inj
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:49,1-54,89
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-inj
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:49,1-54,89
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-inj
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:49,1-54,89
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-inj
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:64,3-69,25
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of extract
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:64,3-69,25
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of extract
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:64,3-69,25
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of extract
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:64,3-69,25
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of extract
+   Checking FiniteEvaluation (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/FiniteEvaluation.agda).
+   Checking RationalCoproduct (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/RationalCoproduct.agda).
+    Checking FiniteFubini (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/FiniteFubini.agda).
+  Checking GenericFinite (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/GenericFinite.agda).
+  Checking GenericRational (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/GenericRational.agda).
+   Checking RationalCounting (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/RationalCounting.agda).
+   Checking LocalWeightArithmetic (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/LocalWeightArithmetic.agda).
+    Checking TwoFinite (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/TwoFinite.agda).
+    Checking TwoCardinality (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/TwoCardinality.agda).
+    Checking LoopCardinality (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/LoopCardinality.agda).
+     Checking FiniteDescent (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/FiniteDescent.agda).
+      Checking Cubical.Data.Rationals (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Rationals.agda).
+  Checking GenericCardinality (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/GenericCardinality.agda).
+   Checking GenericPositiveSum (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/GenericPositiveSum.agda).
+  Checking GenericDimensionStability (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/GenericDimensionStability.agda).
+   Checking GenericSupportSum (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/GenericSupportSum.agda).
+    Checking WeightedFiniteFubini (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/WeightedFiniteFubini.agda).
+    Checking WeightedSumLaws (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/WeightedSumLaws.agda).
+  Checking GenericFubiniInterface (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/GenericFubiniInterface.agda).
+  Checking GeneralFubini (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/GeneralFubini.agda).
+   Checking GenericFubiniSeed (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/GenericFubiniSeed.agda).
+    Checking GenericGeometryBridges (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/GenericGeometryBridges.agda).
+    Checking GenericLowDimensional (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/GenericLowDimensional.agda).
+     Checking RationalReciprocal (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/RationalReciprocal.agda).
+     Checking RecursiveWeightBridge (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/RecursiveWeightBridge.agda).
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/RecursiveWeightBridge.agda:8,41-61
+warning: -W[no]ModuleDoesntExport
+The module Cubical.Foundations.HLevels doesn't export the
+following:
+  isProp→isSet (did you mean 'isPropIsSet'?)
+when scope checking the declaration
+  open import Cubical.Foundations.HLevels using (isProp→isSet)
+    Checking FiniteSetGroupoidFubini (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/FiniteSetGroupoidFubini.agda).
+     Checking FiniteHomSpaces (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/FiniteHomSpaces.agda).
+     Checking FiniteTruncatedFibers (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/FiniteTruncatedFibers.agda).
+      Checking Cubical.Data.FinSet.Quotients (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinSet/Quotients.agda).
+       Checking Cubical.HITs.SetQuotients.EqClass (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/SetQuotients/EqClass.agda).
+       Checking Cubical.Data.FinSet.DecidablePredicate (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinSet/DecidablePredicate.agda).
+        Checking Cubical.Relation.Nullary.DecidablePropositions (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Relation/Nullary/DecidablePropositions.agda).
+      Checking Cubical.HITs.SetTruncation.Fibers (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/SetTruncation/Fibers.agda).
+    Checking FiniteSetFubiniMass (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/FiniteSetFubiniMass.agda).
+     Checking RationalFiniteSum (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/RationalFiniteSum.agda).
+     Checking ActionWeights (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/ActionWeights.agda).
+      Checking Cubical.Algebra.Group.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Algebra/Group/Base.agda).
+      Checking ActionGroupoid (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/ActionGroupoid.agda).
+       Checking Cubical.HITs.GroupoidQuotients (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/GroupoidQuotients.agda).
+        Checking Cubical.HITs.GroupoidQuotients.Base (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/GroupoidQuotients/Base.agda).
+        Checking Cubical.HITs.GroupoidQuotients.Properties (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/GroupoidQuotients/Properties.agda).
+      Checking ActionPaths (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/ActionPaths.agda).
+      Checking PiFiniteAction (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/PiFiniteAction.agda).
+       Checking FiniteTransporters (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/FiniteTransporters.agda).
+       Checking FiniteOrbits (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/FiniteOrbits.agda).
+     Checking OrbitCounting (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/OrbitCounting.agda).
+      Checking Outgoing (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/Outgoing.agda).
+     Checking OrbitWeightRatio (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/OrbitWeightRatio.agda).
+     Checking FiniteSetComponentOrbits (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/FiniteSetComponentOrbits.agda).
+      Checking MonodromyAction (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/MonodromyAction.agda).
+       Checking ComponentMonodromy (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/ComponentMonodromy.agda).
+     Checking FiberStabilizerLoops (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/FiberStabilizerLoops.agda).
+     Checking GenericOrbitMass (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/GenericOrbitMass.agda).
+      Checking WeightedOrbitMass (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/WeightedOrbitMass.agda).
+   Checking GenericConnectedStep (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/GenericConnectedStep.agda).
+    Checking GenericMonodromy (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/GenericMonodromy.agda).
+     Checking ComponentOrbits (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/ComponentOrbits.agda).
+    Checking GenericLoopGeometry (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/GenericLoopGeometry.agda).
+    Checking GenericLoopWeights (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/GenericLoopWeights.agda).
+    Checking GenericLiftMass (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/GenericLiftMass.agda).
+    Checking GenericUnitArithmetic (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/GenericUnitArithmetic.agda).
+    Checking GenericWeightAssembly (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/GenericWeightAssembly.agda).
+   Checking GenericDisconnected (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/GenericDisconnected.agda).
+    Checking GenericGeometryComponents (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/GenericGeometryComponents.agda).
+     Checking GenericGeometryIndexed (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/GenericGeometryIndexed.agda).
+    Checking GenericComponentsCardinality (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/GenericComponentsCardinality.agda).
+    Checking GenericIndexedCardinality (/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/GenericIndexedCardinality.agda).
+
+———— All done; warnings encountered ————————————————————————
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/RecursiveWeightBridge.agda:8,41-61
+warning: -W[no]ModuleDoesntExport
+The module Cubical.Foundations.HLevels doesn't export the
+following:
+  isProp→isSet (did you mean 'isPropIsSet'?)
+when scope checking the declaration
+  open import Cubical.Foundations.HLevels using (isProp→isSet)
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:64,3-69,25
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of extract
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:49,1-54,89
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-inj
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:44,1-47,117
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch-delete
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:38,1-42,100
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-punch
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:33,1-36,70
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-not
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:25,1-29,81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/src/BigSumReindex.agda:21,1-23,53
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Fin/LehmerCode.agda:126,35-55
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda2
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Fin/LehmerCode.agda:125,35-58
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Fin/LehmerCode.agda:121,26-41
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of .extendedlambda0
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Fin/Properties.agda:623,1-625,95
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of retFin
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Fin/Properties.agda:604,1-606,55
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of FinData→Fin
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:122,20-53
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:135,48-81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:133,24-55
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:130,43-74
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda2
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:129,39-72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:128,32-68
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:127,39-72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda0
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:126,19-55
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda0
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:84,53-89
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda0
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:67,50-86
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda0
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:371,34-72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of .extendedlambda5
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:356,34-64
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of .extendedlambda5
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:327,2-334,50
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of sucProdToSumIso
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:314,2-315,62
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinInl
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:301,2-307,28
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of sec
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:294,2-298,93
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ret
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:289,2-291,52
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of inv
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:279,2-282,48
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of fun
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:260,1-267,42
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of finSucMaybeIso
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:245,1-247,71
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinPres∈
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:238,1-241,70
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinElim
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:232,1-234,67
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinRid
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:226,1-228,75
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinAssoc
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:189,1-190,71
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of enum∘toℕ
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:168,1-171,66
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of genδ-FinVec
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:120,1-127,4
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of isWeaken?
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:124,21-127,4
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of .extendedlambda0
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:109,1-114,42
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of discreteFin
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:91,1-106,46
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of injSucFinP
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:91,1-106,46
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: it relies on higher-dimensional unification, which is not
+        yet supported
+
+when checking the definition of injSucFinP
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:85,1-86,47
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of injSucFin
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:81,1-82,29
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of isContrFin1
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:69,1-72,68
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of inj-toℕ
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:65,1-66,72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of fromToId'
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Properties.agda:36,1-37,81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of toℕ<n
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Nat/Order.agda:506,1-508,83
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of ≤'IsPropValued
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Nat/Order.agda:506,1-508,83
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of ≤'IsPropValued
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Nat/Order.agda:503,20-48
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Functions/FunExtEquiv.agda:110,3-111,86
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of rinv
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Functions/FunExtEquiv.agda:110,3-111,86
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of rinv
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Functions/FunExtEquiv.agda:93,1-94,84
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of nAryFunExt⁻
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Functions/FunExtEquiv.agda:93,1-94,84
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of nAryFunExt⁻
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Vec/NAry.agda:37,34-94
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Vec/NAry.agda:36,34-49
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of .extendedlambda0
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Vec/Base.agda:65,1-66,38
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of lookup
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Vec/Base.agda:49,1-50,56
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of foldr
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Vec/Base.agda:49,1-50,56
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of foldr
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Vec/Base.agda:45,1-46,72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of zipWith
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Vec/Base.agda:45,1-46,72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of zipWith
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Vec/Base.agda:33,1-19
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of tail
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/Vec/Base.agda:30,1-18
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of head
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Base.agda:84,1-86,56
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of _++Fin_
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Base.agda:67,1-69,53
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of elim
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Base.agda:54,1-55,20
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of predFin
+
+/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-bokffp47/cubical/Cubical/Data/FinData/Base.agda:44,1-47,24
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of _==_

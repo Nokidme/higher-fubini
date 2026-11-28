@@ -18,7 +18,7 @@ import time
 
 BASE = Path(__file__).resolve().parent
 PIN = 'd69d74c8da03c70325718f96d578d51b622e1dbf'
-DEFAULT_ROOTS = ['GeneralFubini', 'GenericLowDimensional', 'GenericChecks', 'ColdMixedReproduction']
+DEFAULT_ROOTS = ['GeneralFubini', 'GenericLowDimensional', 'GenericChecks', 'ColdMixedReproduction', 'GenericBoundedFubini']
 
 def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()

@@ -1,0 +1,147 @@
+\newcommand{\etalchar}[1]{$^{#1}$}
+\begin{thebibliography}{RSPC{\etalchar{+}}26}
+
+\bibitem[Ane25]{anel2025}
+Mathieu Anel.
+\newblock The category of {$\pi$}-finite spaces, 2025.
+\newblock Version 4, 3 March 2025; first posted 5 July 2021.
+\newblock URL: \url{https://arxiv.org/abs/2107.02082v4}, \href
+  {https://arxiv.org/abs/2107.02082} {\path{arXiv:2107.02082}}, \href
+  {https://doi.org/10.48550/arXiv.2107.02082}
+  {\path{doi:10.48550/arXiv.2107.02082}}.
+
+\bibitem[BD01]{baezdolan2001}
+John~C. Baez and James Dolan.
+\newblock From finite sets to {Feynman} diagrams.
+\newblock In Bj{\"o}rn Engquist and Wilfried Schmid, editors, {\em Mathematics
+  Unlimited --- 2001 and Beyond}, pages 29--50. Springer, Berlin, Heidelberg,
+  2001.
+\newblock \href {https://doi.org/10.1007/978-3-642-56478-9_3}
+  {\path{doi:10.1007/978-3-642-56478-9_3}}.
+
+\bibitem[DW90]{dijkgraafwitten1990}
+Robbert Dijkgraaf and Edward Witten.
+\newblock Topological gauge theories and group cohomology.
+\newblock {\em Communications in Mathematical Physics}, 129(2):393--429, 1990.
+\newblock \href {https://doi.org/10.1007/BF02096988}
+  {\path{doi:10.1007/BF02096988}}.
+
+\bibitem[FMP07]{fariamartinsporter2007}
+Jo{\~a}o Faria~Martins and Timothy Porter.
+\newblock On {Yetter}'s invariant and an extension of the {Dijkgraaf-Witten}
+  invariant to categorical groups.
+\newblock {\em Theory and Applications of Categories}, 18(4):118--150, 2007.
+\newblock Theorem 1.21, equation 8, of preprint version 2 (21 December 2006)
+  gives the mapping-space 2-type weight formula; Section 2 treats twisting
+  separately.
+\newblock URL: \url{https://www.tac.mta.ca/tac/volumes/18/4/18-04abs.html},
+  \href {https://arxiv.org/abs/math/0608484} {\path{arXiv:math/0608484}}.
+
+\bibitem[FMP25]{fariamartinsporter2025}
+Jo{\~a}o Faria~Martins and Timothy Porter.
+\newblock A categorification of {Quinn}'s finite total homotopy {TQFT} with
+  application to {TQFTs} and once-extended {TQFTs} derived from strict
+  omega-groupoids, 2025.
+\newblock Version 2, 29 May 2025; first posted 6 January 2023. Relevant
+  locators: Definition 13, Lemma 47, Section 1.3, and Section 3.7.3.
+\newblock URL: \url{https://arxiv.org/abs/2301.02491v2}, \href
+  {https://arxiv.org/abs/2301.02491} {\path{arXiv:2301.02491}}, \href
+  {https://doi.org/10.48550/arXiv.2301.02491}
+  {\path{doi:10.48550/arXiv.2301.02491}}.
+
+\bibitem[GCKT18]{galvezkocktonks2018}
+Imma G{\'a}lvez-Carrillo, Joachim Kock, and Andrew Tonks.
+\newblock Homotopy linear algebra.
+\newblock {\em Proceedings of the Royal Society of Edinburgh: Section A
+  Mathematics}, 148(2):293--325, 2018.
+\newblock \href {https://doi.org/10.1017/S0308210517000208}
+  {\path{doi:10.1017/S0308210517000208}}.
+
+\bibitem[Hed98]{hedberg1998}
+Michael Hedberg.
+\newblock A coherence theorem for {Martin-L{\"o}f}'s type theory.
+\newblock {\em Journal of Functional Programming}, 8(4):413--436, 1998.
+\newblock \href {https://doi.org/10.1017/S0956796898003153}
+  {\path{doi:10.1017/S0956796898003153}}.
+
+\bibitem[KECA17]{kraus2017}
+Nicolai Kraus, Mart{\'i}n~H{\"o}tzel Escard{\'o}, Thierry Coquand, and Thorsten
+  Altenkirch.
+\newblock Notions of anonymous existence in {Martin-L{\"o}f} type theory.
+\newblock {\em Logical Methods in Computer Science}, 13(1):1--36, 2017.
+\newblock \href {https://doi.org/10.23638/LMCS-13(1:15)2017}
+  {\path{doi:10.23638/LMCS-13(1:15)2017}}.
+
+\bibitem[OM26]{ortizmunoz2026}
+Andr{\'e}s Ortiz-Mu{\~n}oz.
+\newblock Homotopy cardinality and entropy, 2026.
+\newblock Version 4, 13 March 2026; first posted 18 January 2025.
+\newblock URL: \url{https://arxiv.org/abs/2501.10672v4}, \href
+  {https://arxiv.org/abs/2501.10672} {\path{arXiv:2501.10672}}, \href
+  {https://doi.org/10.48550/arXiv.2501.10672}
+  {\path{doi:10.48550/arXiv.2501.10672}}.
+
+\bibitem[Qui95]{quinn1995}
+Frank Quinn.
+\newblock Lectures on axiomatic topological quantum field theory.
+\newblock In Daniel~S. Freed and Karen~K. Uhlenbeck, editors, {\em Geometry and
+  Quantum Field Theory}, volume~1 of {\em IAS/Park City Mathematics Series},
+  pages 323--453. American Mathematical Society, Providence, RI, 1995.
+\newblock \href {https://doi.org/10.1090/pcms/001/05}
+  {\path{doi:10.1090/pcms/001/05}}.
+
+\bibitem[RSPC{\etalchar{+}}26]{agdaunimath2026}
+Egbert Rijke, Elisabeth Stenholm, Jonathan Prieto-Cubides, Fredrik Bakke,
+  et~al.
+\newblock The agda-unimath library, 2026.
+\newblock Software snapshot 75518656f287c203b41cb7f71df46e02b987a084, dated 18
+  October 2026 UTC; not a numbered release.
+\newblock URL:
+  \url{https://github.com/UniMath/agda-unimath/tree/75518656f287c203b41cb7f71df46e02b987a084}.
+
+\bibitem[SS26a]{satischreiber2026quantization}
+Hisham Sati and Urs Schreiber.
+\newblock Complete topological quantization of higher gauge fields.
+\newblock {\em SciPost Physics Lecture Notes}, (127), 2026.
+\newblock Preprint version 2, 8 April 2026; first posted 13 December 2025.
+\newblock \href {https://arxiv.org/abs/2512.12431} {\path{arXiv:2512.12431}},
+  \href {https://doi.org/10.21468/SciPostPhysLectNotes.127}
+  {\path{doi:10.21468/SciPostPhysLectNotes.127}}.
+
+\bibitem[SS26b]{satischreiber2026localsystems}
+Hisham Sati and Urs Schreiber.
+\newblock A global model structure for {$\mathbb K$}-linear {$\infty$}-local
+  systems, 2026.
+\newblock Version 1, 7 April 2026.
+\newblock URL: \url{https://arxiv.org/abs/2604.05671v1}, \href
+  {https://arxiv.org/abs/2604.05671} {\path{arXiv:2604.05671}}, \href
+  {https://doi.org/10.48550/arXiv.2604.05671}
+  {\path{doi:10.48550/arXiv.2604.05671}}.
+
+\bibitem[{The}13]{hottbook2013}
+{The Univalent Foundations Program}.
+\newblock {\em Homotopy Type Theory: Univalent Foundations of Mathematics}.
+\newblock Institute for Advanced Study, 2013.
+\newblock URL: \url{https://homotopytypetheory.org/book}, \href
+  {https://arxiv.org/abs/1308.0729} {\path{arXiv:1308.0729}}.
+
+\bibitem[{The}24]{cubical2024}
+{The Agda Community}.
+\newblock Cubical agda library, 2024.
+\newblock Version 0.7, released 12 February 2024; commit
+  d69d74c8da03c70325718f96d578d51b622e1dbf. Modules
+  Cubical.Data.FinSet.Cardinality and Cubical.Data.FinSet.FiniteChoice.
+\newblock URL:
+  \url{https://github.com/agda/cubical/tree/d69d74c8da03c70325718f96d578d51b622e1dbf}.
+
+\bibitem[VMA21]{vezzosi2021}
+Andrea Vezzosi, Anders M{\"o}rtberg, and Andreas Abel.
+\newblock Cubical {Agda}: A dependently typed programming language with
+  univalence and higher inductive types.
+\newblock {\em Journal of Functional Programming}, 31:e8, 2021.
+\newblock Conference version: Proc. ACM Program. Lang. 3 (ICFP), 2019,
+  doi:10.1145/3341691.
+\newblock \href {https://doi.org/10.1017/S0956796821000034}
+  {\path{doi:10.1017/S0956796821000034}}.
+
+\end{thebibliography}

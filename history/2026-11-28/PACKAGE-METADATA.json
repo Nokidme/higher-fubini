@@ -1,0 +1,45 @@
+{
+  "status": "private local archival-documentation refresh; prepared, not uploaded, pushed, or published",
+  "agda_version": "2.6.4.3",
+  "cubical_commit": "d69d74c8da03c70325718f96d578d51b622e1dbf",
+  "local_agda_files": 159,
+  "successful_cold_runs": [
+    {
+      "directory": "cold-general-_ow4szfb",
+      "roots": [
+        "GenericChecks"
+      ]
+    },
+    {
+      "directory": "cold-general-ym2eu_zz",
+      "roots": [
+        "GeneralFubini",
+        "GenericLowDimensional",
+        "ColdMixedReproduction"
+      ]
+    }
+  ],
+  "reserved_zenodo_doi": "10.5281/zenodo.24619560",
+  "zenodo_payload": "package prepared locally; upload not performed by this preparation",
+  "new_source_and_document_licenses": "unset",
+  "documentation_refresh_date": "2026-11-28",
+  "scientific_verification_date": "2026-11-27",
+  "agda_rerun_for_documentation_refresh": false,
+  "private_repository_url": "https://github.com/Nokidme/higher-fubini",
+  "repository_population_is_local_only": true,
+  "zenodo_draft_url": "https://zenodo.org/uploads/24619560",
+  "zenodo_draft_id": 24619560,
+  "doi_status": "reserved; not registered or public",
+  "zenodo_resource_type": "Software",
+  "zenodo_file_access": "Restricted",
+  "archival_settings_provenance": "supplied task facts; no external state modified or rechecked",
+  "creators": "unset",
+  "historical_zenodo": {
+    "draft_id": 24138859,
+    "reserved_doi": "10.5281/zenodo.24138859",
+    "status": "inaccessible from current account; historical reference; no deletion or current-payload claim"
+  },
+  "documentation_refresh_record": "DOCUMENTATION-REFRESH.json",
+  "historical_document_directory": "history/2026-11-27",
+  "historical_verification_records": "unchanged byte-for-byte; original manuscript/bibliography hashes retained"
+}

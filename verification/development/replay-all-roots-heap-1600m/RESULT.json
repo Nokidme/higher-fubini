@@ -1,0 +1,32 @@
+{
+  "agda_version": "Agda version 2.6.4.3",
+  "agda_binary_sha256": "426ce4557085fd2e8dd0ea66569bb52ac6292f9eefe6e581e37736a286e977eb",
+  "cubical_commit": "d69d74c8da03c70325718f96d578d51b622e1dbf",
+  "roots": [
+    "GeneralFubini",
+    "GenericLowDimensional",
+    "GenericChecks",
+    "ColdMixedReproduction",
+    "GenericBoundedFubini"
+  ],
+  "initial_source_interfaces": 0,
+  "command": [
+    "/home/ubuntu/.local/bin/agda",
+    "--cubical",
+    "--safe",
+    "--no-libraries",
+    "--ignore-interfaces",
+    "-i",
+    "/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-cmlpg1l_",
+    "-i",
+    "/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-cmlpg1l_/src",
+    "-i",
+    "/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-cmlpg1l_/cubical",
+    "/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-cmlpg1l_/ColdPackageReproduction.agda"
+  ],
+  "run_directory": "/home/ubuntu/claude-workspace/hf-bounded/pkg/replay-runs/cold-cmlpg1l_",
+  "time_limit_seconds": 3600,
+  "exit_code": 251,
+  "elapsed_seconds": 345.12499352599843,
+  "timeout": false
+}
