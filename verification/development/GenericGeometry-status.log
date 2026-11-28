@@ -1,0 +1,6 @@
+Agda version 2.6.4.3
+Flags: --no-libraries --cubical --safe -i general-n/src -i reproduction/cubical
+GenericFinite AGDA_EXIT=0
+GenericGeometryIndexed AGDA_EXIT=0
+GenericGeometryComponents AGDA_EXIT=0
+GenericGeometryBridges AGDA_EXIT=0

@@ -1,0 +1,130 @@
+{
+  "record_type": "archival-documentation-only refresh; not a new mathematical verification",
+  "refresh_date": "2026-11-28",
+  "basis": {
+    "original_package": "delivery-general-n-2026-11-27",
+    "original_archive": "higher-fubini-general-n-2026-11-27.zip",
+    "original_archive_sha256": "60f136c1fc972958e15cea5efb6f0774a52f0028cf6125532ce2da7fc6e2f997",
+    "original_archive_bytes": 2335079,
+    "original_file_manifest_sha256": "258275fda61ac5325e673e38a4edc51638cc45708e814a899e0c7b32477718bd"
+  },
+  "document_hash_transition": {
+    "manuscript": {
+      "original_sha256": "1b0552b8f97b56044b29b8b5da281f009b648d3ff2bd1f7387a7c7e8516e9637",
+      "current_sha256": "894a57330f8e8bfe657589f7b9cdb20ee4e2f278af9c4e911a4b1000f03b20e0"
+    },
+    "bibliography": {
+      "original_sha256": "31b33f5ad57afbf409fda964d9629d637d73e06fd5fffe6d07bc66aa875497ef",
+      "current_sha256": "fe39a25cd9a6d28ad3670f95df11ceceefc187095162117203df0e5504f12281"
+    },
+    "reason": "Current hashes differ solely because Appendix A.3 archival status and bibliography archival comments were updated."
+  },
+  "change_boundary": {
+    "manuscript_edit_scope": "Only the content of Appendix A.3 between its heading and ## References",
+    "original_changed_lines": [
+      494,
+      494
+    ],
+    "prefix_bytes_identical": true,
+    "references_and_suffix_bytes_identical": true,
+    "scientific_body_and_excerpts_bytes_identical": true,
+    "bibliography_edit_scope": "Only archival comment lines; all BibTeX entries byte-identical",
+    "bibliography_original_archival_comment_lines": [
+      5,
+      6
+    ],
+    "bibtex_entries_bytes_identical": true,
+    "prefix_sha256": "cc0da9dc11c39478d7cc5f485de011aef530c4e11cc7be6d68e7ac562a701ea2",
+    "references_and_suffix_sha256": "3965ec445c7316116497e363ceb59bfd1aca7c6b71b80188811ba61467a67488"
+  },
+  "preservation": {
+    "local_agda_files": 159,
+    "new_modules": 23,
+    "earlier_files": 136,
+    "all_local_agda_and_cubical_files_byte_identical": true,
+    "source_manifest_byte_identical": true,
+    "source_manifest_sha256": "494e2bb229ff19e19f9884afffdee55daeb64e3eada4c84bc049fb1ac6a4d9d0",
+    "historical_verification_files_byte_identical": true,
+    "historical_verification_sha256": {
+      "verification/cold-runs/cold-general-_ow4szfb/ColdGeneralReproduction.agda": "c8015a4b3efd99340ac1937f7a971d5e442d58ab2b3145d20a56fcac043c4975",
+      "verification/cold-runs/cold-general-_ow4szfb/MANIFEST.json": "31a3d1ea7098b739d4650a4b50daf571cddfdaaeac77efcba4f88fd18ba0a253",
+      "verification/cold-runs/cold-general-_ow4szfb/RESULT.json": "cdf6648052c1c6c3b88d560e933ee8b22b10029d5c7d23b92bc0c08095c1c4f3",
+      "verification/cold-runs/cold-general-_ow4szfb/SOURCE-SHA256.json": "0a1ee32bf6bae506f0caed86b3b1f59eac3b8727ab7fdee6dc075f474bd03a3f",
+      "verification/cold-runs/cold-general-_ow4szfb/check.log": "0d648a2460f836d7af479297717e9e99c56117289c03083c529b1bda1d1f692c",
+      "verification/cold-runs/cold-general-ym2eu_zz/ColdGeneralReproduction.agda": "730bc210fb0875249d3d9c8f259ab7f0f23ec144c5ee28436d982ac986be9a06",
+      "verification/cold-runs/cold-general-ym2eu_zz/MANIFEST.json": "2fd8c47e95ce3019b75804574f36cdb791adc71c41e3640ba7683535e7528571",
+      "verification/cold-runs/cold-general-ym2eu_zz/RESULT.json": "68884aab07c61b11748f73ab5779a1f00337bf46986252b2f4fdd0e14526721e",
+      "verification/cold-runs/cold-general-ym2eu_zz/SOURCE-SHA256.json": "675ad661a98b1f59c8ee04e9ffd41209e43d43c63739e6de43ab2a0560a6d178",
+      "verification/cold-runs/cold-general-ym2eu_zz/check.log": "85ee682f87a1f2c05416720dda32893cd6a12ffb420995bf01736067e6bc94e1",
+      "verification/development/GeneralFubini-development.log": "982498280190904a4b723d2728a89e97819cbc6d79869b5d926cfa313ee332e0",
+      "verification/development/GenericCardinality.log": "30a9df5bc683fa7cf7656bd9bc04319a9825bd71d5f2a5ff9067de5a37292e19",
+      "verification/development/GenericComponentsCardinality.log": "9793f7a9add3866d412714148aa042c00b17e397187fe7c4241a1e6109baaeac",
+      "verification/development/GenericConnectedStep-development.log": "862d0add6ed8f3a35c4898e64f83333b129335f5ca3057ac27bedf54e51552fb",
+      "verification/development/GenericConnectedStep-final.log": "3f3cd953432de9d4b7496dd78c46f67f620b6dca565c81a6f8e18c6769cd0ea8",
+      "verification/development/GenericDisconnected-progress.txt": "bf93dfe514540810e58695f0a48d8b2ee6022b1853f43b684e5f99bd8558a830",
+      "verification/development/GenericDisconnected.log": "a77179e848e9c3660a3c8510b73c4a22d2c369d3a679207bc49dd2886a9c5950",
+      "verification/development/GenericFinite-core.log": "4a1e0848b107301c1cbe461c4f8465ae6b1a08ca48667cfd4d12c1ab43b41cb3",
+      "verification/development/GenericFinite.log": "d357772f4350719fa0078122d24e92dfc48e2e1467d7a7184503769e762fc765",
+      "verification/development/GenericFubiniSeed-final.log": "297176de0e95694e6b6466fcb5122039e4f8d80060e230dcafbd4413f7894b09",
+      "verification/development/GenericFubiniSeed.check.log": "910f6df2e3b5ee326f0afdfd5d10c24a08b83e914d19a428a3cb4bd7630b38ca",
+      "verification/development/GenericGeometry-status.log": "f08999114d8a669739f5c4ff2c24b6a9918904ab5afdc39a6a75f27196e6c824",
+      "verification/development/GenericGeometryBridges.log": "16c101ed34a8d364f8546c9eabf323804fe32a87c4b26f4e57b64d573128c9d1",
+      "verification/development/GenericGeometryComponents.log": "fcf3b92a2f8eaf195bd96cb147eb5cd6cdfc7aa7dd7c418a0c0f19632edfaf93",
+      "verification/development/GenericGeometryIndexed.log": "d357772f4350719fa0078122d24e92dfc48e2e1467d7a7184503769e762fc765",
+      "verification/development/GenericIndexedCardinality.log": "c934cc35dcb446de86566bb291691b8dc3b83632f4dc4efd4ac3c361f2d1a012",
+      "verification/development/GenericLiftMass-final.log": "6148e65c4e2930001c800bf9604e69e6d562444cefc751fc60aa8107f7cacce9",
+      "verification/development/GenericLoopGeometry-development.log": "814e3435bdb5cd9817afe064c79177726613d46546c6053bcd731349fad71070",
+      "verification/development/GenericLoopGeometry-final.log": "e06c452a20207e05d46013ae78b678bcfd4e6b261fb4ccaf1c79a97b04ae4af2",
+      "verification/development/GenericLoopWeights-development.log": "0a691b5811fb8435cc7afa6b910629ae75792bc0e432d338ceaf64483319913d",
+      "verification/development/GenericLoopWeights-final.log": "becdc7d86b0859729012bbc8acf5f9ee48f4305863e2fe1c41b26bd502c93860",
+      "verification/development/GenericLowDimensional-and-Seed.notes.md": "54c8ac702d35d9b6dd7b9c5412fbf3349edf9788f27172d0c11d22a68e953f20",
+      "verification/development/GenericLowDimensional.check.log": "f0ca1c1ed85f0ceaa0cde139113de14bf97d849051bd5f10e458d61574fa38c6",
+      "verification/development/GenericLowDimensional.final.log": "1435defc164e205fc65a24398e6eb3b77cdf837b9c9c54b3f984aadb830c3785",
+      "verification/development/GenericPositiveSum.log": "30a9df5bc683fa7cf7656bd9bc04319a9825bd71d5f2a5ff9067de5a37292e19",
+      "verification/development/GenericRational.log": "30a9df5bc683fa7cf7656bd9bc04319a9825bd71d5f2a5ff9067de5a37292e19",
+      "verification/development/GenericSupportSum-development.log": "948ae1f516e8d19d0b98b6db8feaba4bfcb54760903d999be1dc8f9781dfdc4e",
+      "verification/development/GenericUnitArithmetic-development.log": "fb60ea2c7bc7b541f168037f589c9c7b893c7f2ba18e1e55ce43a19f82440ce8",
+      "verification/development/development-manifest.json": "6d46338f285797b950990e1884e07ef683240be0295dbac1f41145cde1889321",
+      "verification/development/final-verification.json": "360def7f930811ac0b0b6370c73b72a728e2ac347a6611d92972c12fb968c3cd",
+      "verification/development/generic-cardinality-checks.txt": "60a1441685c3e032dbda06644d5b93678905746323dabe1450d800a2729d2ee4",
+      "verification/development/manuscript-validation.json": "99c153c04882cccf9649dfe356cb25f393a9511755905553a8b9a3c202d274fe",
+      "verification/development/monodromy-development.log": "2e233bca27fdd40ccdc73273b4bbddef6b448273718c1c8976f052cd727c8785",
+      "verification/development/pinned-GeneralFubini-GenericLowDimensional-ColdMixedReproduction-result.json": "68884aab07c61b11748f73ab5779a1f00337bf46986252b2f4fdd0e14526721e",
+      "verification/development/pinned-GenericChecks-result.json": "cdf6648052c1c6c3b88d560e933ee8b22b10029d5c7d23b92bc0c08095c1c4f3",
+      "verification/development/regressions/GenericChecks-check.log": "c33813b90672cd5a3b8f39a732b54dc6246c089eefeba4e5e376ca0c9bdf29da",
+      "verification/development/regressions/GenericChecks-optional-dependency-attempt.log": "1c9c93611a4bdfc52f7b83fa6873059215c38bee29a76d7282d149591c5900c9",
+      "verification/development/regressions/GenericChecks-optional-direct-attempt.log": "8b906d666b448b051fbc1094341b34110465af75e8a39177ed136babf757063e",
+      "verification/development/regressions/GenericDimensionStability-check.log": "f1b38d35af534c4de38f4d59c2193a54bc9a9b832553d2fdd9048bb5f5688df5",
+      "verification/development/support-development.log": "1385f6c51e5ed88ad395d7f462cb54f26c73251634fa5d72852679d664615170",
+      "verification/final-verification.json": "360def7f930811ac0b0b6370c73b72a728e2ac347a6611d92972c12fb968c3cd",
+      "verification/previous/MIXED-VERIFICATION.md": "e48b9ba3a786825ebce5bbb22a392c29379d8488ecaab961aa67596d81ae5631",
+      "verification/previous/PINNED-REPRODUCTION.md": "6b82d412252b2cfa6d7b78b0c2c5181ac548cd3edb9420951c986589146c5481"
+    },
+    "agda_rerun": false,
+    "scientific_claims_or_historical_check_facts_changed": false
+  },
+  "archival_association": {
+    "private_repository": "https://github.com/Nokidme/higher-fubini",
+    "unpublished_draft": "https://zenodo.org/uploads/24619560",
+    "reserved_doi": "10.5281/zenodo.24619560",
+    "doi_registered_or_public": false,
+    "resource_type": "Software",
+    "file_access": "Restricted",
+    "creators_and_licenses": "unset; not selected by this preparation",
+    "upload_or_push_performed_by_preparation": false,
+    "fact_basis": "supplied task facts; no browser/network verification or external write"
+  },
+  "historical_archival_caveat": "Draft 24138859 / reserved DOI 10.5281/zenodo.24138859 is inaccessible from the current account. No deletion or current-payload claim. Old wording in preserved evidence and historical snapshots is historical.",
+  "historical_hash_interpretation": "Unchanged final-verification.json and development evidence describe the original 27 November documents and retain their original hashes and metrics. They are not rewritten to match this refresh. Use this record and the current root FILE-SHA256.json for current documentation hashes.",
+  "changed_original_files": [
+    "ARTIFACT-NOTES.md",
+    "FILE-SHA256.json",
+    "LICENSE-STATUS.md",
+    "PACKAGE-METADATA.json",
+    "README.md",
+    "manuscript.md",
+    "references.bib"
+  ],
+  "historical_snapshots": "history/2026-11-27; all original changed documents/manifests preserved byte-for-byte",
+  "manifest_policy": "Root FILE-SHA256.json covers every current package file, including history and this record, excluding only itself. SOURCE-SHA256.json remains byte-identical."
+}

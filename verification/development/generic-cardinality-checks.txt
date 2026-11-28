@@ -1,0 +1,12 @@
+COMMAND: /home/ubuntu/higher-fubini-paper/reproduction/authorized-2026-11-10/toolchain/bin/agda --cubical --safe --no-libraries -i /home/ubuntu/higher-fubini-paper/general-n/src -i /home/ubuntu/higher-fubini-paper/reproduction/cubical /home/ubuntu/higher-fubini-paper/general-n/src/GenericRational.agda
+EXIT: 0
+
+COMMAND: /home/ubuntu/higher-fubini-paper/reproduction/authorized-2026-11-10/toolchain/bin/agda --cubical --safe --no-libraries -i /home/ubuntu/higher-fubini-paper/general-n/src -i /home/ubuntu/higher-fubini-paper/reproduction/cubical /home/ubuntu/higher-fubini-paper/general-n/src/GenericPositiveSum.agda
+EXIT: 0
+
+COMMAND: /home/ubuntu/higher-fubini-paper/reproduction/authorized-2026-11-10/toolchain/bin/agda --cubical --safe --no-libraries -i /home/ubuntu/higher-fubini-paper/general-n/src -i /home/ubuntu/higher-fubini-paper/reproduction/cubical /home/ubuntu/higher-fubini-paper/general-n/src/GenericCardinality.agda
+EXIT: 0
+
+872a10311ba3e687540a3d593a6d2c27de945007a02d411b217169618d2b0450  /home/ubuntu/higher-fubini-paper/general-n/src/GenericRational.agda
+16138d55950528037a81413e5041dadd3934d4d4d2108019456be885e1cd5f8a  /home/ubuntu/higher-fubini-paper/general-n/src/GenericPositiveSum.agda
+1528e2dda60f8fdc8a02d840412008b62ba647cbe2b4088e1aa6be3f23176c17  /home/ubuntu/higher-fubini-paper/general-n/src/GenericCardinality.agda

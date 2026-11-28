@@ -1,0 +1,2 @@
+Components and successor indexed additivity checked exit 0.
+Reduction import blocker: GenericFubiniInterface.agda:22 needs PF-components {n = suc n} β; no parent-owned source edited.

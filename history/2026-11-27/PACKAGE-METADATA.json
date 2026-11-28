@@ -1,0 +1,25 @@
+{
+  "status": "private local review package; not uploaded or published",
+  "agda_version": "2.6.4.3",
+  "cubical_commit": "d69d74c8da03c70325718f96d578d51b622e1dbf",
+  "local_agda_files": 159,
+  "successful_cold_runs": [
+    {
+      "directory": "cold-general-_ow4szfb",
+      "roots": [
+        "GenericChecks"
+      ]
+    },
+    {
+      "directory": "cold-general-ym2eu_zz",
+      "roots": [
+        "GeneralFubini",
+        "GenericLowDimensional",
+        "ColdMixedReproduction"
+      ]
+    }
+  ],
+  "reserved_zenodo_doi": "10.5281/zenodo.24138859",
+  "zenodo_payload": "unchanged older review archive; not this package",
+  "new_source_and_document_licenses": "unset"
+}

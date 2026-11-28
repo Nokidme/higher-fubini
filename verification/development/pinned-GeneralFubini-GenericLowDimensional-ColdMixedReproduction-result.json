@@ -1,0 +1,30 @@
+{
+  "agda_version": "2.6.4.3",
+  "agda_binary_sha256": "e0366ae3461e43161318429e8ae8aed6839976951f2204d31d112db695b7aa21",
+  "cubical_commit": "d69d74c8da03c70325718f96d578d51b622e1dbf",
+  "roots": [
+    "GeneralFubini",
+    "GenericLowDimensional",
+    "ColdMixedReproduction"
+  ],
+  "initial_source_interfaces": 0,
+  "run_directory": "/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-ym2eu_zz",
+  "command": [
+    "/home/ubuntu/higher-fubini-paper/reproduction/authorized-2026-11-10/toolchain/bin/agda",
+    "--cubical",
+    "--safe",
+    "--no-libraries",
+    "--ignore-interfaces",
+    "-i",
+    "/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-ym2eu_zz",
+    "-i",
+    "/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-ym2eu_zz/src",
+    "-i",
+    "/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-ym2eu_zz/cubical",
+    "/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-ym2eu_zz/ColdGeneralReproduction.agda"
+  ],
+  "time_limit_seconds": 900,
+  "exit_code": 0,
+  "elapsed_seconds": 478.56329636600276,
+  "timeout": false
+}

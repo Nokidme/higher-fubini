@@ -1,0 +1,9 @@
+# License and archival status
+
+This is a private local archival-documentation refresh, not a public release or a submission. Creator credits and licenses for the local Agda sources and manuscript/documentation remain unset; none have been chosen by this preparation. No license or author is inferred from the dependency’s license, any account login, the repository owner, or preparation of this package.
+
+The bundled Cubical Agda Library snapshot retains its original license at `cubical/LICENSE`, its citation file, and all source notices, byte-for-byte. Its pinned revision is `d69d74c8da03c70325718f96d578d51b622e1dbf` (Cubical 0.7). Imported third-party materials retain their own rights and notices. Citation and research notes do not relicense the cited publications; primary publication PDFs are not bundled here.
+
+This package is prepared for association with the private repository <https://github.com/Nokidme/higher-fubini> and the new unpublished Zenodo draft <https://zenodo.org/uploads/24619560>. The draft’s DOI `10.5281/zenodo.24619560` is reserved, not registered or public. Its supplied resource type is Software and file access is Restricted; creator and license fields remain unset. No package upload, commit, push, publication, submission, or author contact is performed by this preparation. Any later release requires deliberate creator and license choices, approval of exact files and metadata, and a separate authorized publication action.
+
+Earlier draft `24138859` / reserved DOI `10.5281/zenodo.24138859` is historical provenance and is inaccessible from the current account. It is not claimed to have been deleted; its current payload is not asserted. Original documents under `history/2026-11-27/` and all verification evidence retain their historical wording unchanged. See `DOCUMENTATION-REFRESH.json` for the archival-only hash transition.

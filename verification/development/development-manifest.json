@@ -1,0 +1,30 @@
+{
+  "unchanged_copied_dependencies": 136,
+  "modified_reviewed_dependency_files": [],
+  "new_modules": {
+    "GeneralFubini.agda": "9add16fe3bb6fdf3de3b7f008f03d6a2a3e78362a14a52e8858832f0ca4ebead",
+    "GenericCardinality.agda": "1528e2dda60f8fdc8a02d840412008b62ba647cbe2b4088e1aa6be3f23176c17",
+    "GenericComponentsCardinality.agda": "6f270de03d27323988e709280fa71a52e5f8751e6671e3e416efb41e5e2c3f0b",
+    "GenericConnectedStep.agda": "656b8569e1d5e54baf5811676b9be463c91f57d2a8ae9007e241714a137c25f9",
+    "GenericDisconnected.agda": "dec7282606293514f90662ddb6351d89bf1f48bcb0e03acd4e639c23e30f666f",
+    "GenericFinite.agda": "52e861914b6adaaf360d47f242060436796a5a2b3979ac49d71b383927c3e554",
+    "GenericFubiniInterface.agda": "61edbeb88a63c9eb9d2e49c75dfa151ae1a76271089f2af7d174d991a0f109d3",
+    "GenericFubiniSeed.agda": "5a07b9835f46b78915b2f41ad1dde482d282b2ba6cb8ca48ded689bf40620c06",
+    "GenericGeometryBridges.agda": "7e8e3e03bd2d9af562b6e84f530a30042a376006bd268dcb6467ca6ab9f1f835",
+    "GenericGeometryComponents.agda": "3372a68fb513f742608be1a930fa16696b5c343d4abbe8e8792169fa060c7431",
+    "GenericGeometryIndexed.agda": "95a7d49cb492c6370762152493787774f383557b97d07394b9ffcf4e1ec54d38",
+    "GenericIndexedCardinality.agda": "32bdaef7b83dc7cb18066a3bf0e2325f3054953aac91fc2b79f2529b42e23b84",
+    "GenericLiftMass.agda": "ddf10c5d11c8930bc36064a8d932a2f48be6bd5a573c2a8bde06eca72940efc8",
+    "GenericLoopGeometry.agda": "4a868385f23b39b991236a0504e84a722834d7ec981f7ea1980e90afdf8be0f2",
+    "GenericLoopWeights.agda": "8e87d720197d3f4234767343d3f09ef03a4f59b9524123bce2877d3fc57ebfc1",
+    "GenericLowDimensional.agda": "17eeb58486306ab302011131e045fef3c2ca8fad91b00c4f8c1952678fdd8ff9",
+    "GenericMonodromy.agda": "eec1023af1e1f4f5e0ad6c70f02dccbb9a7fdfdabd4181d7eaa287315a1318d7",
+    "GenericPositiveSum.agda": "16138d55950528037a81413e5041dadd3934d4d4d2108019456be885e1cd5f8a",
+    "GenericRational.agda": "872a10311ba3e687540a3d593a6d2c27de945007a02d411b217169618d2b0450",
+    "GenericSupportSum.agda": "57f138074465454ea14d6631cc8ef35b523526e550cb676c0cec6b53f847e1f7",
+    "GenericUnitArithmetic.agda": "2e2b176482f957e0f55894937e27c3d8c29740e795e4fe3e870d757c3f07d081"
+  },
+  "general_theorem_development_exit": 0,
+  "agda_version": "2.6.4.3",
+  "cubical_commit": "d69d74c8da03c70325718f96d578d51b622e1dbf"
+}

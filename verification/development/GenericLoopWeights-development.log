@@ -1,0 +1,21 @@
+Checking GenericLoopWeights (/home/ubuntu/higher-fubini-paper/general-n/src/GenericLoopWeights.agda).
+Failed to solve the following constraints:
+  PF _n_80 (b ≡ b)
+    =< Σ (isOfHLevel (suc (suc (suc n))) (b ≡ b))
+       (λ _ →
+          Cubical.Data.FinSet.Base.isFinSet ST.∥ b ≡ b ∥₂
+          Cubical.Data.Sigma.Base.× ((x : b ≡ b) → PF n (x ≡ x)))
+    (blocked on _n_80)
+  Σ (isOfHLevel (suc (suc (suc n))) (x ≡ x))
+  (λ _ →
+     Cubical.Data.FinSet.Base.isFinSet ST.∥ x ≡ x ∥₂
+     Cubical.Data.Sigma.Base.× ((x₁ : x ≡ x) → PF n (x₁ ≡ x₁)))
+    =< PF _n_80 (x ≡ x)
+    (blocked on _n_80)
+  isOfHLevel (suc _n_80) (x ≡ y)
+    = (x₁ y₁ : x ≡ y) → isOfHLevel (suc n) (x₁ ≡ y₁)
+    (blocked on _n_80)
+Unsolved metas at the following locations:
+  /home/ubuntu/higher-fubini-paper/general-n/src/GenericLoopWeights.agda:36,10-17
+  /home/ubuntu/higher-fubini-paper/general-n/src/GenericLoopWeights.agda:36,18-19
+  /home/ubuntu/higher-fubini-paper/general-n/src/GenericLoopWeights.agda:36,10-21

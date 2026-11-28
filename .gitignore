@@ -1,0 +1,47 @@
+# Generated Agda interfaces and compiler/build caches
+*.agdai
+_agda/
+.agda/
+.agda-cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.cache/
+replay-runs/
+dist/
+dist-newstyle/
+.stack-work/
+build/
+result
+# Compiler binaries, binary objects, and generated archives
+bin/
+*.o
+*.hi
+*.dyn_o
+*.dyn_hi
+*.so
+*.dll
+*.dylib
+*.exe
+*.a
+*.wasm
+*.zip
+*.tar
+*.tar.gz
+# Authentication material and private account/login receipts
+.env
+.env.*
+.netrc
+credentials*
+*token*
+auth/
+private-account/
+login-receipts/
+*login*receipt*
+*account*receipt*
+auth-receipt*
+receipt.json
+receipts/
+# Nested Git checkout metadata (dependency .github notices are retained)
+.git/

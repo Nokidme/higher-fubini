@@ -1,0 +1,2763 @@
+Checking ColdGeneralReproduction (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/ColdGeneralReproduction.agda).
+ Checking GenericChecks (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/GenericChecks.agda).
+  Checking Cubical.Foundations.Prelude (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Foundations/Prelude.agda).
+   Checking Cubical.Core.Primitives (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Core/Primitives.agda).
+  Checking Cubical.Foundations.HLevels (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Foundations/HLevels.agda).
+   Checking Cubical.Foundations.Function (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Foundations/Function.agda).
+   Checking Cubical.Foundations.Structure (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Foundations/Structure.agda).
+    Checking Cubical.Core.Everything (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Core/Everything.agda).
+     Checking Cubical.Core.Glue (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Core/Glue.agda).
+   Checking Cubical.Functions.FunExtEquiv (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Functions/FunExtEquiv.agda).
+    Checking Cubical.Foundations.CartesianKanOps (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Foundations/CartesianKanOps.agda).
+     Checking Cubical.Foundations.GroupoidLaws (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Foundations/GroupoidLaws.agda).
+     Checking Cubical.Foundations.Transport (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Foundations/Transport.agda).
+      Checking Cubical.Foundations.Equiv (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Foundations/Equiv.agda).
+       Checking Cubical.Foundations.Isomorphism (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Foundations/Isomorphism.agda).
+        Checking Cubical.Foundations.Equiv.Base (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Foundations/Equiv/Base.agda).
+       Checking Cubical.Data.Sigma.Base (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Sigma/Base.agda).
+        Checking Cubical.HITs.PropositionalTruncation.Base (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation/Base.agda).
+      Checking Cubical.Foundations.Univalence (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Foundations/Univalence.agda).
+       Checking Cubical.Reflection.StrictEquiv (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Reflection/StrictEquiv.agda).
+        Checking Cubical.Data.List.Base (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/List/Base.agda).
+         Checking Cubical.Data.Maybe.Base (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Maybe/Base.agda).
+         Checking Cubical.Data.Nat.Base (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Nat/Base.agda).
+          Checking Cubical.Data.Nat.Literals (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Nat/Literals.agda).
+           Checking Cubical.Data.Unit.Base (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Unit/Base.agda).
+          Checking Cubical.Data.Bool.Base (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Bool/Base.agda).
+           Checking Cubical.Data.Empty (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Empty.agda).
+            Checking Cubical.Data.Empty.Base (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Empty/Base.agda).
+            Checking Cubical.Data.Empty.Properties (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Empty/Properties.agda).
+           Checking Cubical.Data.Sum.Base (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Sum/Base.agda).
+            Checking Cubical.Relation.Nullary.Base (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Relation/Nullary/Base.agda).
+             Checking Cubical.Functions.Fixpoint (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Functions/Fixpoint.agda).
+        Checking Cubical.Reflection.Base (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Reflection/Base.agda).
+    Checking Cubical.Data.Vec.Base (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Vec/Base.agda).
+     Checking Cubical.Data.Nat (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Nat.agda).
+      Checking Cubical.Data.Nat.Properties (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Nat/Properties.agda).
+       Checking Cubical.Data.Sigma (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Sigma.agda).
+        Checking Cubical.Data.Sigma.Properties (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Sigma/Properties.agda).
+         Checking Cubical.Foundations.Equiv.HalfAdjoint (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Foundations/Equiv/HalfAdjoint.agda).
+         Checking Cubical.Foundations.Path (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Foundations/Path.agda).
+         Checking Cubical.Relation.Nullary (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Relation/Nullary.agda).
+          Checking Cubical.Relation.Nullary.Properties (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Relation/Nullary/Properties.agda).
+     Checking Cubical.Data.FinData.Base (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Base.agda).
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Base.agda:44,1-47,24
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of _==_
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Base.agda:44,1-47,24
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of _==_
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Base.agda:44,1-47,24
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of _==_
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Base.agda:44,1-47,24
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of _==_
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Base.agda:54,1-55,20
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of predFin
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Base.agda:54,1-55,20
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of predFin
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Base.agda:67,1-69,53
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of elim
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Base.agda:67,1-69,53
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of elim
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Base.agda:84,1-86,56
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of _++Fin_
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Base.agda:84,1-86,56
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of _++Fin_
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Vec/Base.agda:30,1-18
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of head
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Vec/Base.agda:33,1-19
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of tail
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Vec/Base.agda:45,1-46,72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of zipWith
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Vec/Base.agda:45,1-46,72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of zipWith
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Vec/Base.agda:45,1-46,72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of zipWith
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Vec/Base.agda:45,1-46,72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of zipWith
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Vec/Base.agda:49,1-50,56
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of foldr
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Vec/Base.agda:49,1-50,56
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of foldr
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Vec/Base.agda:65,1-66,38
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of lookup
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Vec/Base.agda:65,1-66,38
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of lookup
+    Checking Cubical.Data.Vec.NAry (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Vec/NAry.agda).
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Vec/NAry.agda:36,34-49
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of .extendedlambda0
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Vec/NAry.agda:37,34-94
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Functions/FunExtEquiv.agda:93,1-94,84
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of nAryFunExt⁻
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Functions/FunExtEquiv.agda:93,1-94,84
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of nAryFunExt⁻
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Functions/FunExtEquiv.agda:110,3-111,86
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of rinv
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Functions/FunExtEquiv.agda:110,3-111,86
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of rinv
+   Checking Cubical.Foundations.Pointed.Base (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Foundations/Pointed/Base.agda).
+  Checking Cubical.Data.Nat.Order (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Nat/Order.agda).
+   Checking Cubical.Data.Sum (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Sum.agda).
+    Checking Cubical.Data.Sum.Properties (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Sum/Properties.agda).
+     Checking Cubical.Functions.Embedding (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Functions/Embedding.agda).
+      Checking Cubical.Foundations.Equiv.Properties (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Foundations/Equiv/Properties.agda).
+      Checking Cubical.Foundations.Powerset (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Foundations/Powerset.agda).
+      Checking Cubical.Functions.Fibration (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Functions/Fibration.agda).
+      Checking Cubical.Structures.Axioms (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Structures/Axioms.agda).
+       Checking Cubical.Foundations.SIP (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Foundations/SIP.agda).
+   Checking Cubical.Induction.WellFounded (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Induction/WellFounded.agda).
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Nat/Order.agda:503,20-48
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Nat/Order.agda:506,1-508,83
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of ≤'IsPropValued
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Nat/Order.agda:506,1-508,83
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of ≤'IsPropValued
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Nat/Order.agda:506,1-508,83
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of ≤'IsPropValued
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Nat/Order.agda:506,1-508,83
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of ≤'IsPropValued
+  Checking Cubical.Data.Bool (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Bool.agda).
+   Checking Cubical.Data.Bool.Properties (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Bool/Properties.agda).
+    Checking Cubical.Functions.Involution (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Functions/Involution.agda).
+    Checking Cubical.Foundations.Pointed (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Foundations/Pointed.agda).
+     Checking Cubical.Foundations.Pointed.Properties (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Foundations/Pointed/Properties.agda).
+     Checking Cubical.Foundations.Pointed.FunExt (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Foundations/Pointed/FunExt.agda).
+      Checking Cubical.Foundations.Pointed.Homotopy (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Foundations/Pointed/Homotopy.agda).
+       Checking Cubical.Foundations.Equiv.Fiberwise (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Foundations/Equiv/Fiberwise.agda).
+       Checking Cubical.Homotopy.Base (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Homotopy/Base.agda).
+     Checking Cubical.Foundations.Pointed.Homogeneous (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Foundations/Pointed/Homogeneous.agda).
+      Checking Cubical.Structures.Pointed (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Structures/Pointed.agda).
+    Checking Cubical.Data.Unit (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Unit.agda).
+     Checking Cubical.Data.Unit.Properties (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Unit/Properties.agda).
+      Checking Cubical.Data.Prod.Base (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Prod/Base.agda).
+    Checking Cubical.HITs.PropositionalTruncation (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation.agda).
+     Checking Cubical.HITs.PropositionalTruncation.Properties (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda).
+      Checking Cubical.Data.FinData (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData.agda).
+       Checking Cubical.Data.FinData.Properties (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda).
+        Checking Cubical.Data.Maybe (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Maybe.agda).
+         Checking Cubical.Data.Maybe.Properties (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Maybe/Properties.agda).
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:36,1-37,81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of toℕ<n
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:36,1-37,81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of toℕ<n
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:65,1-66,72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of fromToId'
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:65,1-66,72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of fromToId'
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:69,1-72,68
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of inj-toℕ
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:69,1-72,68
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of inj-toℕ
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:69,1-72,68
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of inj-toℕ
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:69,1-72,68
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of inj-toℕ
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:69,1-72,68
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of inj-toℕ
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:69,1-72,68
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of inj-toℕ
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:81,1-82,29
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of isContrFin1
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:81,1-82,29
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of isContrFin1
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:85,1-86,47
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of injSucFin
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:85,1-86,47
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of injSucFin
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:85,1-86,47
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of injSucFin
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:85,1-86,47
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of injSucFin
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:91,1-106,46
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: it relies on higher-dimensional unification, which is not
+        yet supported
+
+when checking the definition of injSucFinP
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:91,1-106,46
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: it relies on higher-dimensional unification, which is not
+        yet supported
+
+when checking the definition of injSucFinP
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:91,1-106,46
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of injSucFinP
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:91,1-106,46
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of injSucFinP
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:91,1-106,46
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of injSucFinP
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:91,1-106,46
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of injSucFinP
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:91,1-106,46
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: it relies on higher-dimensional unification, which is not
+        yet supported
+
+when checking the definition of injSucFinP
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:91,1-106,46
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: it relies on higher-dimensional unification, which is not
+        yet supported
+
+when checking the definition of injSucFinP
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:91,1-106,46
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: it relies on higher-dimensional unification, which is not
+        yet supported
+
+when checking the definition of injSucFinP
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:91,1-106,46
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: it relies on higher-dimensional unification, which is not
+        yet supported
+
+when checking the definition of injSucFinP
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:109,1-114,42
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of discreteFin
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:109,1-114,42
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of discreteFin
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:109,1-114,42
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of discreteFin
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:109,1-114,42
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of discreteFin
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:124,21-127,4
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of .extendedlambda0
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:124,21-127,4
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of .extendedlambda0
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:120,1-127,4
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of isWeaken?
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:120,1-127,4
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of isWeaken?
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:120,1-127,4
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of isWeaken?
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:120,1-127,4
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of isWeaken?
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:168,1-171,66
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of genδ-FinVec
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:168,1-171,66
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of genδ-FinVec
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:168,1-171,66
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of genδ-FinVec
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:168,1-171,66
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of genδ-FinVec
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:189,1-190,71
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of enum∘toℕ
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:189,1-190,71
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of enum∘toℕ
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:226,1-228,75
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinAssoc
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:226,1-228,75
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinAssoc
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:232,1-234,67
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinRid
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:232,1-234,67
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinRid
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:238,1-241,70
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinElim
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:238,1-241,70
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinElim
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:245,1-247,71
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinPres∈
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:245,1-247,71
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinPres∈
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:260,1-267,42
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of finSucMaybeIso
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:260,1-267,42
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of finSucMaybeIso
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:260,1-267,42
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of finSucMaybeIso
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:260,1-267,42
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of finSucMaybeIso
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:279,2-282,48
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of fun
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:279,2-282,48
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of fun
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:289,2-291,52
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of inv
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:289,2-291,52
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of inv
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:294,2-298,93
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ret
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:294,2-298,93
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ret
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:301,2-307,28
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of sec
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:301,2-307,28
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of sec
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:314,2-315,62
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinInl
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:314,2-315,62
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinInl
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:327,2-334,50
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of sucProdToSumIso
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:327,2-334,50
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of sucProdToSumIso
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:327,2-334,50
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of sucProdToSumIso
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:327,2-334,50
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of sucProdToSumIso
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:356,34-64
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of .extendedlambda5
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:356,34-64
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of .extendedlambda5
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:371,34-72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of .extendedlambda5
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:371,34-72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of .extendedlambda5
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:67,50-86
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda0
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:67,50-86
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda0
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:84,53-89
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda0
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:84,53-89
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda0
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:126,19-55
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda0
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:126,19-55
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda0
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:127,39-72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda0
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:127,39-72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda0
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:128,32-68
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:128,32-68
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:129,39-72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:129,39-72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:130,43-74
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda2
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:130,43-74
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda2
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:133,24-55
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:133,24-55
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:135,48-81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:135,48-81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:122,20-53
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:122,20-53
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+     Checking Cubical.HITs.PropositionalTruncation.MagicTrick (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation/MagicTrick.agda).
+  Checking Cubical.Data.FinSet.Base (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinSet/Base.agda).
+   Checking Cubical.Data.Fin (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Fin.agda).
+    Checking Cubical.Data.Fin.Base (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Fin/Base.agda).
+     Checking Cubical.Data.Nat.Order.Recursive (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Nat/Order/Recursive.agda).
+    Checking Cubical.Data.Fin.Properties (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Fin/Properties.agda).
+     Checking Cubical.Functions.Surjection (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Functions/Surjection.agda).
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Fin/Properties.agda:604,1-606,55
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of FinData→Fin
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Fin/Properties.agda:604,1-606,55
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of FinData→Fin
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Fin/Properties.agda:623,1-625,95
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of retFin
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Fin/Properties.agda:623,1-625,95
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of retFin
+    Checking Cubical.Data.Fin.Literals (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Fin/Literals.agda).
+   Checking Cubical.Data.SumFin (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/SumFin.agda).
+    Checking Cubical.Data.SumFin.Base (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/SumFin/Base.agda).
+    Checking Cubical.Data.SumFin.Properties (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/SumFin/Properties.agda).
+     Checking Cubical.Data.Fin.LehmerCode (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Fin/LehmerCode.agda).
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Fin/LehmerCode.agda:121,26-41
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of .extendedlambda0
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Fin/LehmerCode.agda:125,35-58
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Fin/LehmerCode.agda:126,35-55
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda2
+  Checking Cubical.Data.FinSet.Properties (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinSet/Properties.agda).
+   Checking Cubical.Relation.Nullary.HLevels (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Relation/Nullary/HLevels.agda).
+  Checking Cubical.Data.Rationals.Base (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Rationals/Base.agda).
+   Checking Cubical.Data.NatPlusOne (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/NatPlusOne.agda).
+    Checking Cubical.Data.NatPlusOne.Base (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/NatPlusOne/Base.agda).
+    Checking Cubical.Data.NatPlusOne.Properties (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/NatPlusOne/Properties.agda).
+   Checking Cubical.Data.Int (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Int.agda).
+    Checking Cubical.Data.Int.Base (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Int/Base.agda).
+    Checking Cubical.Data.Int.Properties (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Int/Properties.agda).
+   Checking Cubical.HITs.SetQuotients (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/SetQuotients.agda).
+    Checking Cubical.HITs.SetQuotients.Base (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/SetQuotients/Base.agda).
+    Checking Cubical.HITs.SetQuotients.Properties (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/SetQuotients/Properties.agda).
+     Checking Cubical.Relation.Binary.Base (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Relation/Binary/Base.agda).
+      Checking Cubical.Functions.Logic (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Functions/Logic.agda).
+     Checking Cubical.HITs.TypeQuotients (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/TypeQuotients.agda).
+      Checking Cubical.HITs.TypeQuotients.Base (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/TypeQuotients/Base.agda).
+      Checking Cubical.HITs.TypeQuotients.Properties (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/TypeQuotients/Properties.agda).
+     Checking Cubical.HITs.SetTruncation (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/SetTruncation.agda).
+      Checking Cubical.HITs.SetTruncation.Base (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/SetTruncation/Base.agda).
+      Checking Cubical.HITs.SetTruncation.Properties (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/SetTruncation/Properties.agda).
+  Checking Cubical.Data.Rationals.Properties (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Rationals/Properties.agda).
+  Checking GenericFinite (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/GenericFinite.agda).
+   Checking Cubical.Data.FinSet.Constructors (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinSet/Constructors.agda).
+    Checking Cubical.Data.FinSet.FiniteChoice (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinSet/FiniteChoice.agda).
+  Checking GenericRational (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/GenericRational.agda).
+   Checking RationalCounting (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/RationalCounting.agda).
+    Checking FiniteGroupoid (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/FiniteGroupoid.agda).
+     Checking Cubical.Data.FinSet.Cardinality (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinSet/Cardinality.agda).
+      Checking Cubical.Data.FinSet.Induction (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinSet/Induction.agda).
+    Checking GroupoidCardinality (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/GroupoidCardinality.agda).
+     Checking Cubical.Algebra.CommMonoid.Base (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Algebra/CommMonoid/Base.agda).
+      Checking Cubical.Algebra.Monoid (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Algebra/Monoid.agda).
+       Checking Cubical.Algebra.Monoid.Base (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Algebra/Monoid/Base.agda).
+        Checking Cubical.Algebra.Semigroup (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Algebra/Semigroup.agda).
+         Checking Cubical.Algebra.Semigroup.Base (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Algebra/Semigroup/Base.agda).
+          Checking Cubical.Reflection.RecordEquiv (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Reflection/RecordEquiv.agda).
+           Checking Cubical.Data.List (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/List.agda).
+            Checking Cubical.Data.List.Properties (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/List/Properties.agda).
+          Checking Cubical.Displayed.Base (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Displayed/Base.agda).
+           Checking Cubical.Relation.Binary (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Relation/Binary.agda).
+            Checking Cubical.Relation.Binary.Properties (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Relation/Binary/Properties.agda).
+          Checking Cubical.Displayed.Auto (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Displayed/Auto.agda).
+           Checking Cubical.Displayed.Subst (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Displayed/Subst.agda).
+           Checking Cubical.Displayed.Morphism (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Displayed/Morphism.agda).
+           Checking Cubical.Displayed.Constant (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Displayed/Constant.agda).
+           Checking Cubical.Displayed.Function (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Displayed/Function.agda).
+            Checking Cubical.Functions.Implicit (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Functions/Implicit.agda).
+            Checking Cubical.Displayed.Sigma (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Displayed/Sigma.agda).
+           Checking Cubical.Displayed.Generic (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Displayed/Generic.agda).
+           Checking Cubical.Displayed.Unit (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Displayed/Unit.agda).
+           Checking Cubical.Displayed.Universe (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Displayed/Universe.agda).
+          Checking Cubical.Displayed.Record (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Displayed/Record.agda).
+           Checking Cubical.Displayed.Properties (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Displayed/Properties.agda).
+           Checking Cubical.Displayed.Prop (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Displayed/Prop.agda).
+     Checking FiniteSums (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/FiniteSums.agda).
+      Checking Cubical.Algebra.Monoid.BigOp (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Algebra/Monoid/BigOp.agda).
+     Checking BigSumReindex (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda).
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:21,1-23,53
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:21,1-23,53
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:21,1-23,53
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:21,1-23,53
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:25,1-29,81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:25,1-29,81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:25,1-29,81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:25,1-29,81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:25,1-29,81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:25,1-29,81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:25,1-29,81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:25,1-29,81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:25,1-29,81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:25,1-29,81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:33,1-36,70
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-not
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:33,1-36,70
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-not
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:33,1-36,70
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-not
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:33,1-36,70
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-not
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:33,1-36,70
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-not
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:33,1-36,70
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-not
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:38,1-42,100
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-punch
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:38,1-42,100
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-punch
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:38,1-42,100
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-punch
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:38,1-42,100
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-punch
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:38,1-42,100
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-punch
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:38,1-42,100
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-punch
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:38,1-42,100
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-punch
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:38,1-42,100
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-punch
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:38,1-42,100
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-punch
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:38,1-42,100
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-punch
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:44,1-47,117
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch-delete
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:44,1-47,117
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch-delete
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:44,1-47,117
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch-delete
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:44,1-47,117
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch-delete
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:44,1-47,117
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch-delete
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:44,1-47,117
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch-delete
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:49,1-54,89
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-inj
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:49,1-54,89
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-inj
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:49,1-54,89
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-inj
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:49,1-54,89
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-inj
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:49,1-54,89
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-inj
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:49,1-54,89
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-inj
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:49,1-54,89
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-inj
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:49,1-54,89
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-inj
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:49,1-54,89
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-inj
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:49,1-54,89
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-inj
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:64,3-69,25
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of extract
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:64,3-69,25
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of extract
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:64,3-69,25
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of extract
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:64,3-69,25
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of extract
+   Checking LocalWeightArithmetic (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/LocalWeightArithmetic.agda).
+    Checking TwoFinite (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/TwoFinite.agda).
+    Checking TwoCardinality (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/TwoCardinality.agda).
+     Checking FiniteEvaluation (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/FiniteEvaluation.agda).
+    Checking LoopCardinality (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/LoopCardinality.agda).
+     Checking FiniteDescent (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/FiniteDescent.agda).
+      Checking Cubical.Data.Rationals (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Rationals.agda).
+  Checking GenericCardinality (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/GenericCardinality.agda).
+   Checking GenericPositiveSum (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/GenericPositiveSum.agda).
+    Checking OpaqueRationalSums (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/OpaqueRationalSums.agda).
+     Checking RationalCoproduct (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/RationalCoproduct.agda).
+      Checking FiniteFubini (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/FiniteFubini.agda).
+  Checking GenericDimensionStability (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/GenericDimensionStability.agda).
+   Checking GenericSupportSum (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/GenericSupportSum.agda).
+    Checking WeightedFiniteFubini (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/WeightedFiniteFubini.agda).
+    Checking WeightedSumLaws (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/WeightedSumLaws.agda).
+  Checking GenericFubiniInterface (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/GenericFubiniInterface.agda).
+  Checking GeneralFubini (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/GeneralFubini.agda).
+   Checking GenericFubiniSeed (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/GenericFubiniSeed.agda).
+    Checking GenericGeometryBridges (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/GenericGeometryBridges.agda).
+    Checking GenericLowDimensional (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/GenericLowDimensional.agda).
+     Checking RationalReciprocal (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/RationalReciprocal.agda).
+     Checking RecursiveWeightBridge (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/RecursiveWeightBridge.agda).
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/RecursiveWeightBridge.agda:8,41-61
+warning: -W[no]ModuleDoesntExport
+The module Cubical.Foundations.HLevels doesn't export the
+following:
+  isProp→isSet (did you mean 'isPropIsSet'?)
+when scope checking the declaration
+  open import Cubical.Foundations.HLevels using (isProp→isSet)
+    Checking FiniteSetGroupoidFubini (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/FiniteSetGroupoidFubini.agda).
+     Checking FiniteHomSpaces (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/FiniteHomSpaces.agda).
+     Checking FiniteTruncatedFibers (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/FiniteTruncatedFibers.agda).
+      Checking Cubical.Data.FinSet.Quotients (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinSet/Quotients.agda).
+       Checking Cubical.HITs.SetQuotients.EqClass (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/SetQuotients/EqClass.agda).
+       Checking Cubical.Data.FinSet.DecidablePredicate (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinSet/DecidablePredicate.agda).
+        Checking Cubical.Relation.Nullary.DecidablePropositions (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Relation/Nullary/DecidablePropositions.agda).
+      Checking Cubical.HITs.SetTruncation.Fibers (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/SetTruncation/Fibers.agda).
+    Checking FiniteSetFubiniMass (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/FiniteSetFubiniMass.agda).
+     Checking RationalFiniteSum (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/RationalFiniteSum.agda).
+     Checking ActionWeights (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/ActionWeights.agda).
+      Checking Cubical.Algebra.Group.Base (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Algebra/Group/Base.agda).
+      Checking ActionGroupoid (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/ActionGroupoid.agda).
+       Checking Cubical.HITs.GroupoidQuotients (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/GroupoidQuotients.agda).
+        Checking Cubical.HITs.GroupoidQuotients.Base (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/GroupoidQuotients/Base.agda).
+        Checking Cubical.HITs.GroupoidQuotients.Properties (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/GroupoidQuotients/Properties.agda).
+      Checking ActionPaths (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/ActionPaths.agda).
+      Checking PiFiniteAction (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/PiFiniteAction.agda).
+       Checking FiniteTransporters (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/FiniteTransporters.agda).
+       Checking FiniteOrbits (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/FiniteOrbits.agda).
+     Checking OrbitCounting (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/OrbitCounting.agda).
+      Checking Outgoing (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/Outgoing.agda).
+     Checking OrbitWeightRatio (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/OrbitWeightRatio.agda).
+     Checking FiniteSetComponentOrbits (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/FiniteSetComponentOrbits.agda).
+      Checking MonodromyAction (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/MonodromyAction.agda).
+       Checking ComponentMonodromy (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/ComponentMonodromy.agda).
+     Checking FiberStabilizerLoops (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/FiberStabilizerLoops.agda).
+     Checking GenericOrbitMass (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/GenericOrbitMass.agda).
+      Checking WeightedOrbitMass (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/WeightedOrbitMass.agda).
+   Checking GenericConnectedStep (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/GenericConnectedStep.agda).
+    Checking GenericMonodromy (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/GenericMonodromy.agda).
+     Checking ComponentOrbits (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/ComponentOrbits.agda).
+    Checking GenericLoopGeometry (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/GenericLoopGeometry.agda).
+    Checking GenericLoopWeights (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/GenericLoopWeights.agda).
+    Checking GenericLiftMass (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/GenericLiftMass.agda).
+    Checking GenericUnitArithmetic (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/GenericUnitArithmetic.agda).
+    Checking GenericWeightAssembly (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/GenericWeightAssembly.agda).
+   Checking GenericDisconnected (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/GenericDisconnected.agda).
+    Checking GenericGeometryComponents (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/GenericGeometryComponents.agda).
+     Checking GenericGeometryIndexed (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/GenericGeometryIndexed.agda).
+    Checking GenericComponentsCardinality (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/GenericComponentsCardinality.agda).
+    Checking GenericIndexedCardinality (/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/GenericIndexedCardinality.agda).
+
+———— All done; warnings encountered ————————————————————————
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/RecursiveWeightBridge.agda:8,41-61
+warning: -W[no]ModuleDoesntExport
+The module Cubical.Foundations.HLevels doesn't export the
+following:
+  isProp→isSet (did you mean 'isPropIsSet'?)
+when scope checking the declaration
+  open import Cubical.Foundations.HLevels using (isProp→isSet)
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:64,3-69,25
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of extract
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:49,1-54,89
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-inj
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:44,1-47,117
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch-delete
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:38,1-42,100
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-punch
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:33,1-36,70
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-not
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:25,1-29,81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/src/BigSumReindex.agda:21,1-23,53
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Fin/LehmerCode.agda:126,35-55
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda2
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Fin/LehmerCode.agda:125,35-58
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Fin/LehmerCode.agda:121,26-41
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of .extendedlambda0
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Fin/Properties.agda:623,1-625,95
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of retFin
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Fin/Properties.agda:604,1-606,55
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of FinData→Fin
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:122,20-53
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:135,48-81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:133,24-55
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:130,43-74
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda2
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:129,39-72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:128,32-68
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:127,39-72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda0
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:126,19-55
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda0
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:84,53-89
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda0
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:67,50-86
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda0
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:371,34-72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of .extendedlambda5
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:356,34-64
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of .extendedlambda5
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:327,2-334,50
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of sucProdToSumIso
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:314,2-315,62
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinInl
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:301,2-307,28
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of sec
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:294,2-298,93
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ret
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:289,2-291,52
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of inv
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:279,2-282,48
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of fun
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:260,1-267,42
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of finSucMaybeIso
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:245,1-247,71
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinPres∈
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:238,1-241,70
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinElim
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:232,1-234,67
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinRid
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:226,1-228,75
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinAssoc
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:189,1-190,71
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of enum∘toℕ
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:168,1-171,66
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of genδ-FinVec
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:120,1-127,4
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of isWeaken?
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:124,21-127,4
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of .extendedlambda0
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:109,1-114,42
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of discreteFin
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:91,1-106,46
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of injSucFinP
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:91,1-106,46
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: it relies on higher-dimensional unification, which is not
+        yet supported
+
+when checking the definition of injSucFinP
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:85,1-86,47
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of injSucFin
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:81,1-82,29
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of isContrFin1
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:69,1-72,68
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of inj-toℕ
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:65,1-66,72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of fromToId'
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Properties.agda:36,1-37,81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of toℕ<n
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Nat/Order.agda:506,1-508,83
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of ≤'IsPropValued
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Nat/Order.agda:506,1-508,83
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of ≤'IsPropValued
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Nat/Order.agda:503,20-48
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Functions/FunExtEquiv.agda:110,3-111,86
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of rinv
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Functions/FunExtEquiv.agda:110,3-111,86
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of rinv
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Functions/FunExtEquiv.agda:93,1-94,84
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of nAryFunExt⁻
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Functions/FunExtEquiv.agda:93,1-94,84
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of nAryFunExt⁻
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Vec/NAry.agda:37,34-94
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Vec/NAry.agda:36,34-49
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of .extendedlambda0
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Vec/Base.agda:65,1-66,38
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of lookup
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Vec/Base.agda:49,1-50,56
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of foldr
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Vec/Base.agda:49,1-50,56
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of foldr
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Vec/Base.agda:45,1-46,72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of zipWith
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Vec/Base.agda:45,1-46,72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of zipWith
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Vec/Base.agda:33,1-19
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of tail
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/Vec/Base.agda:30,1-18
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of head
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Base.agda:84,1-86,56
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of _++Fin_
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Base.agda:67,1-69,53
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of elim
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Base.agda:54,1-55,20
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of predFin
+
+/home/ubuntu/higher-fubini-paper/general-n/reproduction/cold-general-_ow4szfb/cubical/Cubical/Data/FinData/Base.agda:44,1-47,24
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of _==_

@@ -1,0 +1,740 @@
+Checking GenericLiftMass (/home/ubuntu/higher-fubini-paper/general-n/src/GenericLiftMass.agda).
+
+———— All done; warnings encountered ————————————————————————
+
+/home/ubuntu/higher-fubini-paper/general-n/src/BigSumReindex.agda:64,3-69,25
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of extract
+
+/home/ubuntu/higher-fubini-paper/general-n/src/BigSumReindex.agda:49,1-54,89
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-inj
+
+/home/ubuntu/higher-fubini-paper/general-n/src/BigSumReindex.agda:44,1-47,117
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch-delete
+
+/home/ubuntu/higher-fubini-paper/general-n/src/BigSumReindex.agda:38,1-42,100
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-punch
+
+/home/ubuntu/higher-fubini-paper/general-n/src/BigSumReindex.agda:33,1-36,70
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete-not
+
+/home/ubuntu/higher-fubini-paper/general-n/src/BigSumReindex.agda:25,1-29,81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of punch
+
+/home/ubuntu/higher-fubini-paper/general-n/src/BigSumReindex.agda:21,1-23,53
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of delete
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/Fin/LehmerCode.agda:126,35-55
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda2
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/Fin/LehmerCode.agda:125,35-58
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/Fin/LehmerCode.agda:121,26-41
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of .extendedlambda0
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/Fin/Properties.agda:623,1-625,95
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of retFin
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/Fin/Properties.agda:604,1-606,55
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of FinData→Fin
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:122,20-53
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:135,48-81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:133,24-55
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:130,43-74
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda2
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:129,39-72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:128,32-68
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:127,39-72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda0
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:126,19-55
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda0
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:84,53-89
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda0
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/HITs/PropositionalTruncation/Properties.agda:67,50-86
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda0
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/FinData/Properties.agda:371,34-72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of .extendedlambda5
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/FinData/Properties.agda:356,34-64
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of .extendedlambda5
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/FinData/Properties.agda:327,2-334,50
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of sucProdToSumIso
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/FinData/Properties.agda:314,2-315,62
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinInl
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/FinData/Properties.agda:301,2-307,28
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of sec
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/FinData/Properties.agda:294,2-298,93
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ret
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/FinData/Properties.agda:289,2-291,52
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of inv
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/FinData/Properties.agda:279,2-282,48
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of fun
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/FinData/Properties.agda:260,1-267,42
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of finSucMaybeIso
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/FinData/Properties.agda:245,1-247,71
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinPres∈
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/FinData/Properties.agda:238,1-241,70
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinElim
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/FinData/Properties.agda:232,1-234,67
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinRid
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/FinData/Properties.agda:226,1-228,75
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of ++FinAssoc
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/FinData/Properties.agda:189,1-190,71
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of enum∘toℕ
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/FinData/Properties.agda:168,1-171,66
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of genδ-FinVec
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/FinData/Properties.agda:120,1-127,4
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of isWeaken?
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/FinData/Properties.agda:124,21-127,4
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of .extendedlambda0
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/FinData/Properties.agda:109,1-114,42
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of discreteFin
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/FinData/Properties.agda:91,1-106,46
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of injSucFinP
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/FinData/Properties.agda:91,1-106,46
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: it relies on higher-dimensional unification, which is not
+        yet supported
+
+when checking the definition of injSucFinP
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/FinData/Properties.agda:85,1-86,47
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of injSucFin
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/FinData/Properties.agda:81,1-82,29
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of isContrFin1
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/FinData/Properties.agda:69,1-72,68
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of inj-toℕ
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/FinData/Properties.agda:65,1-66,72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of fromToId'
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/FinData/Properties.agda:36,1-37,81
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor ℕsuc,
+        which is not yet supported
+
+when checking the definition of toℕ<n
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/Nat/Order.agda:506,1-508,83
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of ≤'IsPropValued
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/Nat/Order.agda:506,1-508,83
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of ≤'IsPropValued
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/Nat/Order.agda:503,20-48
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Functions/FunExtEquiv.agda:110,3-111,86
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of rinv
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Functions/FunExtEquiv.agda:110,3-111,86
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of rinv
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Functions/FunExtEquiv.agda:93,1-94,84
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of nAryFunExt⁻
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Functions/FunExtEquiv.agda:93,1-94,84
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of nAryFunExt⁻
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/Vec/NAry.agda:37,34-94
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of .extendedlambda1
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/Vec/NAry.agda:36,34-49
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of .extendedlambda0
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/Vec/Base.agda:65,1-66,38
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of lookup
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/Vec/Base.agda:49,1-50,56
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of foldr
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/Vec/Base.agda:49,1-50,56
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of foldr
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/Vec/Base.agda:45,1-46,72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of zipWith
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/Vec/Base.agda:45,1-46,72
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor zero,
+        which is not yet supported
+
+when checking the definition of zipWith
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/Vec/Base.agda:33,1-19
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of tail
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/Vec/Base.agda:30,1-18
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of head
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/FinData/Base.agda:84,1-86,56
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of _++Fin_
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/FinData/Base.agda:67,1-69,53
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of elim
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/FinData/Base.agda:54,1-55,20
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of predFin
+
+/home/ubuntu/higher-fubini-paper/reproduction/cubical/Cubical/Data/FinData/Base.agda:44,1-47,24
+warning: -W[no]UnsupportedIndexedMatch
+This clause uses pattern-matching features that are not yet
+supported by Cubical Agda, the function to which it belongs will
+not compute when applied to transports.
+
+Reason: It relies on injectivity of the data constructor suc, which
+        is not yet supported
+
+when checking the definition of _==_

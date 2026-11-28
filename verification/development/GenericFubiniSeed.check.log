@@ -1,0 +1,18 @@
+Checking GenericFubiniSeed (/home/ubuntu/higher-fubini-paper/general-n/src/GenericFubiniSeed.agda).
+ Checking GenericFubiniInterface (/home/ubuntu/higher-fubini-paper/general-n/src/GenericFubiniInterface.agda).
+/home/ubuntu/higher-fubini-paper/general-n/src/GenericFubiniSeed.agda:15,1-35
+Failed to solve the following constraints:
+  Σ (isOfHLevel (suc (suc (suc n))) B)
+  (λ _ →
+     Cubical.Data.FinSet.Base.isFinSet ST.∥ B ∥₂
+     Cubical.Data.Sigma.Base.× ((x : B) → PF n (x ≡ x)))
+    =< PF _n_22 B
+    (blocked on _n_22)
+when scope checking the declaration
+  open import GenericFubiniInterface
+/home/ubuntu/higher-fubini-paper/general-n/src/GenericFubiniSeed.agda:15,1-35
+Unsolved metas at the following locations:
+  /home/ubuntu/higher-fubini-paper/general-n/src/GenericFubiniInterface.agda:22,25-38
+  /home/ubuntu/higher-fubini-paper/general-n/src/GenericFubiniInterface.agda:22,39-40
+when scope checking the declaration
+  open import GenericFubiniInterface
