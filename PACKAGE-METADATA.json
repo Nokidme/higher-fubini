@@ -1,5 +1,5 @@
 {
-  "status": "private local branch bounded-levels; committed locally, not pushed, uploaded, or published",
+  "status": "version 2026-11-30; archived on Zenodo under DOI 10.5281/zenodo.24619560",
   "agda_version": "2.6.4.3",
   "cubical_commit": "d69d74c8da03c70325718f96d578d51b622e1dbf",
   "local_agda_files": 160,
@@ -28,20 +28,24 @@
     }
   ],
   "reserved_zenodo_doi": "10.5281/zenodo.24619560",
-  "zenodo_payload": "package prepared locally; upload not performed by this preparation",
-  "new_source_and_document_licenses": "unset",
+  "zenodo_payload": "zip of this package built with git archive from the commit that contains this file",
+  "new_source_and_document_licenses": "MIT (LICENSE); bundled cubical/ keeps its own MIT licence",
   "documentation_refresh_date": "2026-11-28",
   "scientific_verification_date": "2026-11-27",
   "agda_rerun_for_documentation_refresh": false,
-  "private_repository_url": "https://github.com/Nokidme/higher-fubini",
-  "repository_population_is_local_only": true,
+  "repository_population_is_local_only": false,
   "zenodo_draft_url": "https://zenodo.org/uploads/24619560",
   "zenodo_draft_id": 24619560,
-  "doi_status": "reserved; not registered or public",
+  "doi_status": "registered on publication of Zenodo record 24619560",
   "zenodo_resource_type": "Software",
-  "zenodo_file_access": "Restricted",
-  "archival_settings_provenance": "supplied task facts; no external state modified or rechecked",
-  "creators": "unset",
+  "zenodo_file_access": "Public",
+  "archival_settings_provenance": "set by the author's instruction of 30 November 2026",
+  "creators": [
+    {
+      "name": "Nikodem Witkowski",
+      "orcid": "0009-0008-8241-7059"
+    }
+  ],
   "historical_zenodo": {
     "draft_id": 24138859,
     "reserved_doi": "10.5281/zenodo.24138859",
@@ -59,5 +63,15 @@
     "verification_record": "verification/bounded-levels-verification.json",
     "manuscript": "replaced by the rewritten paper; previous version in history/2026-11-28/",
     "paper_source": "paper/"
+  },
+  "version": "2026-11-30",
+  "repository_url": "https://github.com/Nokidme/higher-fubini",
+  "licence_and_ai_statement_update": {
+    "date": "2026-11-30",
+    "changes": [
+      "AI-use section and Appendix A.3 licence filled in manuscript.md and paper/latex",
+      "ORCID added to the byline",
+      "LICENSE and CITATION.cff added"
+    ]
   }
 }

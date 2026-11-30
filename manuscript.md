@@ -1,6 +1,6 @@
 # Homotopy Cardinality of Dependent Sums in All Dimensions: A Representative-Free Formalization in Cubical Agda
 
-Nikodem Witkowski, Independent Scholar
+Nikodem Witkowski, Independent Scholar, ORCID [0009-0008-8241-7059](https://orcid.org/0009-0008-8241-7059)
 
 ## Abstract
 
@@ -547,7 +547,11 @@ The dependent-sum formula for homotopy cardinality can be derived constructively
 
 ## Use of AI tools
 
-[To be added before submission: a methods-level description of AI use in the research, formalization and writing, as required by the target venue, together with the author's statement of responsibility.]
+I used AI systems throughout this work, and the arrangement matters for what the artifact certifies. The formalization was developed on a cloud computer provided by Manus. That computer hosts the Agda backend of AgdaLab (agdalab.dev), a browser-based Agda environment that I built, and the backend runs the pinned Agda 2.6.4.3 against the Cubical 0.7 sources described in Appendix A. Agents worked on this machine in a loop of proposing code, running the type checker and reading its errors. I inspected and checked modules interactively in AgdaLab, against the same compiler and library.
+
+Two agentic systems did most of the drafting. Manus AI, the agent that operates the computer, assisted with Agda development and debugging, with locating and analysing sources and references, and with drafting and revising earlier versions of the text. Claude (Anthropic), connected to the same computer, reviewed the manuscript editorially and revised the exposition into its present form. It also wrote the bounded-level module `GenericBoundedFubini`, ran the replay of it reported in Appendix A.2 and prepared the LaTeX source. I directed the work, chose the results to pursue and decided what the paper claims.
+
+No proof step rests on the word of an AI system. Every result stated here is established by Agda's type checker under `--cubical --safe`, which excludes postulates and pragmas that bypass the checker. The checked sources are recorded by hash in the artifact. A reader who trusts none of the tools named above can rerun the checks with `REPLAY.py` and an independently installed Agda. What the type checker cannot certify is that the Agda statements say what the text says. That correspondence is argued through the excerpts quoted in §§2, 3, 8 and 10, and responsibility for it, for the prose, and for the attribution of results to the cited works is mine.
 
 ## Appendix A. Proof artifact and reproduction
 
@@ -559,11 +563,11 @@ The local proof modules use `--cubical --safe`. `GenericFinite` defines recursiv
 
 ### A.2. Reproduction
 
-The development is pinned to Agda 2.6.4.3 and to the Cubical library 0.7 at commit `d69d74c8da03c70325718f96d578d51b622e1dbf`, whose sources are included in the artifact. Each check copies the sources to a fresh directory, starts with no interface files, isolates `HOME`, disables library resolution, and runs `agda --cubical --safe --no-libraries --ignore-interfaces`. A replay of `GeneralFubini`, `GenericLowDimensional` and an umbrella of fifteen retained earlier roots completed with exit status zero, as did a separate replay of `GenericChecks`. I checked `GenericBoundedFubini` against its dependency closure in a fresh directory with no interface files, an isolated `HOME` and library resolution disabled, and it also completed with exit status zero. The artifact includes commands, source hashes and complete logs, together with a script `REPLAY.py` that accepts an independently installed Agda 2.6.4.3. These checks isolate the sources from cached interfaces and libraries; they do not bootstrap the compiler or fix the operating system image.
+The development is pinned to Agda 2.6.4.3 and to the Cubical library 0.7 at commit `d69d74c8da03c70325718f96d578d51b622e1dbf`, whose sources are included in the artifact. Each check copies the sources to a fresh directory, starts with no interface files, isolates `HOME`, disables library resolution, and runs `agda --cubical --safe --no-libraries --ignore-interfaces`. A replay of `GeneralFubini`, `GenericLowDimensional` and an umbrella of fifteen retained earlier roots completed with exit status zero, as did a separate replay of `GenericChecks`. A replay of `GenericBoundedFubini` by `REPLAY.py` itself, whose dependency closure contains `GeneralFubini` and the whole of the theorem, also completed with exit status zero. The artifact includes commands, source hashes and complete logs, together with a script `REPLAY.py` that accepts an independently installed Agda 2.6.4.3. These checks isolate the sources from cached interfaces and libraries; they do not bootstrap the compiler or fix the operating system image.
 
 ### A.3. Availability
 
-The formalization, including the pinned Cubical library sources, the replay script and the logs of the checks described in §A.2, is archived on Zenodo at <https://doi.org/10.5281/zenodo.24619560> under [LICENSE: to be chosen by the author before publication].
+The formalization, including the pinned Cubical library sources, the replay script and the logs of the checks described in §A.2, is archived on Zenodo at <https://doi.org/10.5281/zenodo.24619560> under the MIT License. The bundled Cubical library sources keep their own MIT licence and copyright notices.
 
 ## References
 

@@ -1,6 +1,6 @@
 # Intrinsic homotopy cardinality and dependent-sum Fubini
 
-**Private local branch `bounded-levels` · 28 November 2026 · Committed locally; not pushed, uploaded, published, or submitted**
+**Version 2026-11-30 · MIT License · Zenodo DOI [10.5281/zenodo.24619560](https://doi.org/10.5281/zenodo.24619560) · Nikodem Witkowski, ORCID [0009-0008-8241-7059](https://orcid.org/0009-0008-8241-7059)**
 
 `manuscript.md` presents the theorem for every n ≥ 1: a π-finite n-type base, π-finite (n−1)-type fibers, and a dependent total in one universe. Disconnected and empty bases and empty fibers are allowed. `src/GeneralFubini.agda` constructs total finiteness and proves the intrinsic rational component-weighted formula by terminating structural induction. Its second exported endpoint proves the equation for any supplied total-finiteness witness. `src/GenericBoundedFubini.agda` proves the bounded-level corollary: for a π-finite m-type base (m ≥ 1) and π-finite k-type fibers, the same formula holds at any common level n with m ≼ n and k ≼ n, with fiber masses and component weights computed at their original levels.
 
@@ -39,13 +39,13 @@ The recursive invariant is proved to agree with the earlier groupoid and 2-type 
 
 The theorem proves finite numerical integration in stages under the stated hypotheses. It does not formalize gauge field spaces, a TQFT, or a complete boundary-gluing construction. The paper distinguishes the recursive invariant from an independently exported general product-of-homotopy-group-orders theorem, which is not formalized.
 
-This package is prepared for association with the private repository <https://github.com/Nokidme/higher-fubini> and the unpublished Zenodo draft <https://zenodo.org/uploads/24619560>. Its reserved DOI `10.5281/zenodo.24619560` is not registered or publicly available. Creators and licenses remain unset. No upload or Git push of this package has been performed by this preparation. See `LICENSE-STATUS.md`.
+This version is archived on Zenodo under DOI `10.5281/zenodo.24619560` and kept in the repository <https://github.com/Nokidme/higher-fubini>. The creator is Nikodem Witkowski. The package is released under the MIT License (`LICENSE`), except the bundled `cubical/` sources, which keep their own MIT licence and notices; `CITATION.cff` gives the citation. See `LICENSE-STATUS.md`.
 
 ## Bounded-levels update, 28 November 2026
 
 This branch adds `src/GenericBoundedFubini.agda`, so the package now has 160 local Agda files (24 new generic modules and 136 earlier files). No earlier Agda file and no Cubical file changed. `REPLAY.py` changes only by adding `GenericBoundedFubini` to its default roots, and `SOURCE-SHA256.json` is regenerated for the 160 local files and the unchanged Cubical sources. A cold replay of the root `GenericBoundedFubini` with this `REPLAY.py`, from no interface files, is recorded in `verification/cold-runs/cold-bokffp47/` (exit status 0, about 161 seconds, 63 local and 145 Cubical modules). Its dependency closure contains `GeneralFubini` and every module of the closed theorem. The sources of the other default roots are byte-identical to those of the 27 November cold runs, whose records remain in `verification/cold-runs/`. `verification/bounded-levels-verification.json` summarizes the new evidence.
 
-`manuscript.md` and `references.bib` are replaced by the rewritten paper, which states the bounded-level result as Corollary 3. The previous versions of the manuscript, bibliography and package documents are kept byte-identical in `history/2026-11-28/`. The rewritten manuscript still contains two marked placeholders, the AI-use statement and the licence in Appendix A.3, which the author must fill before any submission.
+`manuscript.md` and `references.bib` are replaced by the rewritten paper, which states the bounded-level result as Corollary 3. The previous versions of the manuscript, bibliography and package documents are kept byte-identical in `history/2026-11-28/`. On 30 November 2026 the author filled the AI-use statement and the licence in Appendix A.3, added his ORCID, and chose the MIT License for the package.
 
 The 27 November documents, the earlier Zenodo draft references and the earlier verification evidence remain as described in `history/2026-11-27/`, `DOCUMENTATION-REFRESH.json` and `verification/`. Old DOI `10.5281/zenodo.24138859` in historical documents or verification evidence describes the earlier archival state; draft `24138859` is inaccessible from the current account, and no deletion or current-payload claim is made.
 

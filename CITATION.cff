@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite it as below."
+title: "Homotopy cardinality of dependent sums in all dimensions: Cubical Agda formalization"
+type: software
+authors:
+  - family-names: Witkowski
+    given-names: Nikodem
+    orcid: "https://orcid.org/0009-0008-8241-7059"
+version: "2026-11-30"
+date-released: "2026-11-30"
+doi: "10.5281/zenodo.24619560"
+license: MIT
+repository-code: "https://github.com/Nokidme/higher-fubini"
+keywords:
+  - homotopy cardinality
+  - homotopy type theory
+  - univalent foundations
+  - Cubical Agda
+  - pi-finite types
+  - formalized mathematics
